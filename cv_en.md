@@ -11,7 +11,7 @@
 
 In 2024 I led the development of the build, installation and update system for the Garage Equipment division's software: 75,000+ devices across Europe, the US, Brazil, Japan, China, Korea and Australia. Since April 2022 I formed and led a three-person R&D development team.
 
-Currently at Eurogroup, working on a .NET 8 microservice system with RabbitMQ, MongoDB and SQL Server. I built the Azure DevOps pipelines from scratch and introduced the observability stack with Grafana, Loki and Prometheus.
+Currently at Eurogroup, I build the group's software products in .NET 10 and Angular and take them to production: energy plant and building supervision, photovoltaic quotations, business applications. I defined the CI/CD and observability standard for all projects and started the company's on-premise AI platform, with open-weight LLMs and RAG over confidential documents.
 
 In my own time I build Risurge, a SaaS for athletes that can also be operated by talking to an AI agent. .NET 10, Angular 22, Azure, Anthropic API, CI/CD on GitHub Actions.
 
@@ -23,14 +23,29 @@ In my own time I build Risurge, a SaaS for athletes that can also be operated by
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 December 2025 – Present
 
-- Took over an existing **microservice system**, responsible for its maintenance and evolution: asynchronous communication via **RabbitMQ (MQTT)**, polyglot persistence on **MongoDB** and **SQL Server**
-- Applied **resilience patterns** (retry, circuit breaker, timeout, bulkhead) to inter-service communication
-- Built the **Azure DevOps** build, test and deploy pipelines from scratch, with secrets managed through pipeline libraries
-- Introduced the **observability stack** — **Grafana**, **Loki** and **Prometheus**, run as **Docker** containers
-- Introduced **AI coding agents**, now used across the group to accelerate the digitalisation of internal processes
-- Applied **Clean Architecture** and **SOLID** when extending the codebase, with input validation and **OWASP Top 10** mitigations
+I build the group's software products and take them to production, from the APIs and the web app to the release pipeline and monitoring. I started and run the company's on-premise artificial intelligence platform.
 
-**Tech stack:** C# .NET 8, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit
+**Key achievements**
+
+- **BuildingsSupervisor**: designed and built from scratch the building monitoring platform. It collects probe data through plugin-based connectors (MQTT included) and forwards alarms to the existing supervision chain. I took it from the first scaffolding to the 1.0 production release.
+- **Supervisor** (energy plant supervision): evolved the alarms → rules → tickets chain and made it more robust (broker reconnection, time-zone handling, alarm aggregation). Introduced a permission model based on device families.
+- **Company AI platform (Eurogroup.AI)**: built document chat, wiki, admin console and a single gateway to the models, all on-premise. Sized the hardware (96 GB GPU), served open-weight LLMs (Qwen family, MoE architectures) and built safety guardrails, usage tracking and a RAG pipeline over confidential documents that never leave the machine.
+- **Photovoltaic and TLC quotation portal**: automated quote calculation and issuing, with an Excel engine ported to .NET, a 3D roof view and integration with Google Solar API and PVGIS.
+- **Business applications**: built Warehouse.NC (non-conforming materials warehouse) from scratch and contributed to PV Support Tool (site-survey wizard, ERP integration).
+- **DevOps**: defined the CI/CD standard for all projects on Azure DevOps (per-branch semantic versioning, PR validation, a release orchestrator with selective deployment of applications and databases). Cloud and on-prem agents run in parallel with no licence costs.
+- **Observability**: introduced centralised logs, traces and metrics (Serilog + Grafana Loki, OpenTelemetry + Tempo, Prometheus) as the standard for every service.
+- **AI-assisted development process**: designed a system of AI agents that picks up work items from the Azure DevOps board and carries the code through to the PR, separating technical decisions from product decisions, which stay with people. Wrote reusable standards and procedures for the team.
+
+**Technical skills**
+
+- **Backend**: C#, .NET 10, ASP.NET Core, Worker/Windows Service, Entity Framework, SignalR
+- **Frontend**: Angular, PrimeNG, TypeScript
+- **Data**: SQL Server (SSDT/dacpac), MongoDB, RabbitMQ, MQTT
+- **DevOps**: Azure DevOps (YAML pipelines, branch policies, Variable Groups), IIS, Git, semantic versioning
+- **Observability**: OpenTelemetry, Grafana Loki, Tempo, Prometheus, Serilog
+- **Security**: Keycloak (OIDC/JWT, RBAC), secrets management
+- **AI/LLM**: llama.cpp, on-premise LLMs (MoE, quantisation), RAG, guardrails, Claude Code and multi-agent systems
+- **Domain**: energy, photovoltaics, building automation, ticketing
 
 ---
 
@@ -91,8 +106,8 @@ Web application for gym training management, aimed at athletes: workout plan edi
 ### Languages & Frameworks
 | Area | Technologies |
 |---|---|
-| **Backend** | C# .NET 8 / .NET Core, ASP.NET Core Web API, ASP.NET MVC, WCF |
-| **Frontend** | Angular, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
+| **Backend** | C# .NET 10 / .NET Core, ASP.NET Core Web API, Worker Service, Entity Framework, SignalR, ASP.NET MVC, WCF |
+| **Frontend** | Angular, PrimeNG, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
 | **Desktop** | WPF, Windows Forms, Windows CE |
 | **Scripting/Other** | NSIS, XSLT, JSON |
 
@@ -111,13 +126,14 @@ Web application for gym training management, aimed at athletes: workout plan edi
 |---|---|
 | **Azure** | WebApp, Functions, SQL Database, Service Bus, Application Insights, Key Vault |
 | **Containers** | Docker, Docker Compose |
-| **CI/CD** | Azure DevOps Pipelines, Git, branching strategies |
-| **Monitoring** | Application Insights, Grafana, Loki, Prometheus, structured logging |
+| **CI/CD** | Azure DevOps YAML Pipelines, branch policies, semantic versioning, Git, GitHub Actions |
+| **Hosting** | IIS, Windows Service |
+| **Observability** | OpenTelemetry, Grafana, Loki, Tempo, Prometheus, Serilog, Application Insights |
 
 ### Database & Search
 | Area | Technologies |
 |---|---|
-| **Relational** | SQL Server, Azure SQL, SQLite |
+| **Relational** | SQL Server (SSDT/dacpac), Azure SQL, SQLite |
 | **NoSQL** | MongoDB |
 | **Full-text Search** | ElasticSearch, Apache Solr |
 
@@ -126,12 +142,19 @@ Web application for gym training management, aimed at athletes: workout plan edi
 |---|---|
 | **Unit Testing** | MSTest, xUnit, Moq, FluentAssertions |
 | **Approach** | Test-driven development, systematic code reviews |
-| **AI & Productivity** | Claude Code, GitHub Copilot |
+| **AI & Productivity** | Claude Code, multi-agent systems, GitHub Copilot |
+
+### AI & LLM
+| Area | Technologies |
+|---|---|
+| **On-premise LLMs** | llama.cpp, open-weight models (Qwen, MoE), quantisation, GPU sizing |
+| **Applications** | RAG, guardrails, model gateway, agent loop and tool calling |
 
 ### Security
 | Area | Skills |
 |---|---|
 | **Fundamentals** | OWASP Top 10, input validation, secure authentication/authorisation |
+| **Identity** | Keycloak (OIDC/JWT, RBAC) |
 | **Azure** | Key Vault, Managed Identity, HTTPS enforcement |
 | **Secrets & Credentials** | Secure management of secrets, passwords and API keys (Key Vault, protected env vars, no hardcoding) |
 

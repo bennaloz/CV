@@ -19,7 +19,7 @@ Sviluppo software da 14 anni, quasi tutti in TEXA. Applicazioni desktop WPF e Wi
 
 Nel 2024 ho guidato lo sviluppo del sistema di produzione, installazione e aggiornamento del software della divisione Garage Equipment: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori in R&D.
 
-Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 8 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus.
+Oggi in Eurogroup sviluppo e porto in produzione i prodotti software del gruppo in .NET 10 e Angular: supervisione di impianti energetici ed edifici, preventivi fotovoltaici, gestionali. Ho definito lo standard CI/CD e di osservabilità dei progetti e ho avviato la piattaforma di IA on-premise dell'azienda, con LLM open-weight e RAG su documenti riservati.
 
 Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversando con un agente AI. .NET 10, Angular 22, Azure, Anthropic API, CI/CD su GitHub Actions.
 
@@ -31,14 +31,29 @@ Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversand
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 Dicembre 2025 – Presente
 
-- Subentrato su un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server**
-- Applicazione di pattern di **resilienza** (retry, circuit breaker, timeout, bulkhead) alla comunicazione tra servizi
-- Creazione da zero delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
-- Introduzione dello **stack di osservabilità** (**Grafana**, **Loki**, **Prometheus**) tramite container **Docker**
-- Applicazione di **Clean Architecture** e principi **SOLID** nell'estensione del codebase, input validation e prevenzione **OWASP Top 10**
-- Ho introdotto l'uso dei **coding agent AI**, oggi utilizzati nel gruppo per accelerare la digitalizzazione dei processi interni
+Sviluppo e porto in produzione i prodotti software del gruppo, dalle API alla WebApp, fino alla pipeline di rilascio e al monitoraggio. Ho avviato e seguo la piattaforma di intelligenza artificiale on-premise dell'azienda.
 
-**Tech stack:** C# .NET 8, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit
+**Principali realizzazioni**
+
+- **BuildingsSupervisor**: ho progettato e sviluppato da zero la piattaforma di monitoraggio degli edifici. Raccoglie i dati dalle sonde tramite connettori a plugin (anche MQTT) e invia gli allarmi alla catena di supervisione esistente. L'ho portata dal primo scaffolding al rilascio 1.0 in produzione.
+- **Supervisor** (supervisione impianti energetici): ho evoluto la catena allarmi → regole → ticket e ne ho migliorato la robustezza (riconnessione ai broker, gestione dei fusi orari, aggregazione degli allarmi). Ho introdotto un modello di permessi per famiglie di dispositivi.
+- **Piattaforma IA aziendale (Eurogroup.AI)**: ho realizzato chat documentale, wiki, console di amministrazione e un gateway unico verso i modelli, tutto on-premise. Ho dimensionato l'hardware (GPU da 96 GB), servito LLM open-weight (famiglia Qwen, architetture MoE) e costruito guardrail di sicurezza, tracciamento d'uso e una pipeline RAG su documenti riservati che non escono dalla macchina.
+- **Portale preventivi fotovoltaico e TLC**: ho automatizzato il calcolo e l'emissione dei preventivi, con un motore Excel portato in .NET, la vista 3D del tetto e l'integrazione con Google Solar API e PVGIS.
+- **Applicazioni gestionali**: ho sviluppato da zero Warehouse.NC (magazzino materiali non conformi) e ho contribuito a PV Support Tool (wizard dei sopralluoghi, integrazione con l'ERP).
+- **DevOps**: ho definito lo standard CI/CD dei progetti su Azure DevOps (versionamento semantico per branch, validazione delle PR, release orchestrator con deploy selettivo di applicazioni e database). Agenti cloud e on-prem lavorano in parallelo senza costi di licenza.
+- **Osservabilità**: ho introdotto log, tracce e metriche centralizzati (Serilog + Grafana Loki, OpenTelemetry + Tempo, Prometheus) come standard per ogni servizio.
+- **Processo di sviluppo con l'IA**: ho progettato un sistema di agenti AI che prende in carico le attività dalla board di Azure DevOps e porta il codice fino alla PR, distinguendo le decisioni tecniche da quelle di prodotto, che restano alle persone. Ho scritto standard e procedure riutilizzabili per il team.
+
+**Competenze tecniche**
+
+- **Backend**: C#, .NET 10, ASP.NET Core, Worker/Windows Service, Entity Framework, SignalR
+- **Frontend**: Angular, PrimeNG, TypeScript
+- **Dati**: SQL Server (SSDT/dacpac), MongoDB, RabbitMQ, MQTT
+- **DevOps**: Azure DevOps (YAML pipelines, branch policy, Variable Group), IIS, Git, versionamento semantico
+- **Osservabilità**: OpenTelemetry, Grafana Loki, Tempo, Prometheus, Serilog
+- **Sicurezza**: Keycloak (OIDC/JWT, RBAC), gestione dei segreti
+- **AI/LLM**: llama.cpp, LLM on-premise (MoE, quantizzazione), RAG, guardrail, Claude Code e sistemi multi-agente
+- **Dominio**: energia, fotovoltaico, building automation, ticketing
 
 ---
 
@@ -99,8 +114,8 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 ### Linguaggi & Framework
 | Area | Tecnologie |
 |---|---|
-| **Backend** | C# .NET 8 / .NET Core, ASP.NET Core Web API, ASP.NET MVC, WCF |
-| **Frontend** | Angular, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
+| **Backend** | C# .NET 10 / .NET Core, ASP.NET Core Web API, Worker Service, Entity Framework, SignalR, ASP.NET MVC, WCF |
+| **Frontend** | Angular, PrimeNG, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
 | **Desktop** | WPF, Windows Forms, Windows CE |
 | **Scripting/Altri** | NSIS, XSLT, JSON |
 
@@ -119,13 +134,14 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 |---|---|
 | **Azure** | WebApp, Functions, SQL Database, Service Bus, Application Insights, Key Vault |
 | **Container** | Docker, Docker Compose |
-| **CI/CD** | Azure DevOps Pipelines, Git, branching strategies |
-| **Monitoring** | Application Insights, Grafana, Loki, Prometheus, logging strutturato |
+| **CI/CD** | Azure DevOps YAML Pipelines, branch policy, versionamento semantico, Git, GitHub Actions |
+| **Hosting** | IIS, Windows Service |
+| **Osservabilità** | OpenTelemetry, Grafana, Loki, Tempo, Prometheus, Serilog, Application Insights |
 
 ### Database & Search
 | Area | Tecnologie |
 |---|---|
-| **Relazionali** | SQL Server, Azure SQL, SQLite |
+| **Relazionali** | SQL Server (SSDT/dacpac), Azure SQL, SQLite |
 | **NoSQL** | MongoDB |
 | **Full-text Search** | ElasticSearch, Apache Solr |
 
@@ -134,12 +150,19 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 |---|---|
 | **Unit Testing** | MSTest, xUnit, Moq, FluentAssertions |
 | **Approccio** | Test-driven development, code review sistematiche |
-| **AI & Produttività** | Claude Code, GitHub Copilot |
+| **AI & Produttività** | Claude Code, sistemi multi-agente, GitHub Copilot |
+
+### AI & LLM
+| Area | Tecnologie |
+|---|---|
+| **LLM on-premise** | llama.cpp, modelli open-weight (Qwen, MoE), quantizzazione, dimensionamento GPU |
+| **Applicazioni** | RAG, guardrail, gateway verso i modelli, agent loop e tool calling |
 
 ### Security
 | Area | Competenze |
 |---|---|
 | **Fondamenti** | OWASP Top 10, input validation, autenticazione/autorizzazione sicura |
+| **Identity** | Keycloak (OIDC/JWT, RBAC) |
 | **Azure** | Key Vault, Managed Identity, HTTPS enforcement |
 | **Segreti & Credenziali** | Gestione sicura di segreti, password e chiavi API (Key Vault, variabili d'ambiente protette, no hardcoding) |
 
@@ -181,7 +204,7 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 
 ## 🏷️ Keywords
 
-`.NET` `C#` `Azure` `Microservizi` `Clean Architecture` `DDD` `CQRS` `RabbitMQ` `Docker` `SQL Server` `MongoDB` `ElasticSearch` `Angular` `TypeScript` `CI/CD` `Azure DevOps` `GitHub Copilot` `MSTest` `xUnit` `OWASP` `Team Leadership` `Agile` `Scrum` `.NET 10` `GitHub Actions` `Stripe` `SaaS` `AI Agent` `Tool Calling` `LLM Integration`
+`.NET` `C#` `Azure` `Microservizi` `Clean Architecture` `DDD` `CQRS` `RabbitMQ` `Docker` `SQL Server` `MongoDB` `ElasticSearch` `Angular` `TypeScript` `CI/CD` `Azure DevOps` `GitHub Copilot` `MSTest` `xUnit` `OWASP` `Team Leadership` `Agile` `Scrum` `.NET 10` `GitHub Actions` `Stripe` `SaaS` `AI Agent` `Tool Calling` `LLM Integration` `LLM on-premise` `RAG` `llama.cpp` `OpenTelemetry` `Keycloak` `MQTT` `Building Automation` `Fotovoltaico`
 
 ---
 
