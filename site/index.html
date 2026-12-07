@@ -3,242 +3,231 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Riccardo Beninatto · bennaloz</title>
-<meta name="description" content="Riccardo Beninatto, Senior Software Developer .NET e Azure a Treviso. 14 anni di software, sistemi distribuiti, cloud e agenti AI.">
-<link rel="icon" href="assets/logo/a-monogramma.svg" type="image/svg+xml">
+<title>Riccardo Beninatto · Software e AI su misura</title>
+<meta name="description" content="Software su misura, automazione e AI per PMI e team tecnici. Riccardo Beninatto, sviluppatore senior a Treviso.">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
-/* VOICE  diretto, concreto, da sviluppatore: fatti e numeri, niente slogan
-   IDEA   il muro arancione della foto diventa il colore del sito: una pagina calda, non il solito blu-tech
-   PICTURE la foto a tutta altezza nell'hero, su campo terracotta che continua fino al footer
-   COLOUR terracotta #c4532a dominante, inchiostro #1b1714, bianco; sabbia #f4e4d4 per le bande
-   TYPE   Sora per titoli, Inter per il testo. LAYOUT hero a due colonne, poi bande a tutta larghezza */
-:root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#141110);--ink:light-dark(#1b1714,#f4ece6);--mute:light-dark(#5d544d,#b9ada4);
-  --accent:#c4532a;--accent-ink:light-dark(#a8441f,#ec8a62);--sand:light-dark(#f6e8da,#211a16);--line:light-dark(#e6d6c7,#3a2f29)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
-h3{font-size:20px}
-a{color:var(--accent-ink)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
-.sand{background:var(--sand)}
-
-/* nav */
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,18px);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font:700 19px Sora,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
-.brand img{width:34px;height:34px}
-nav ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 2px;display:inline-block}
-nav ul a:hover{color:var(--accent-ink)}
-
-/* hero */
-.hero{background:var(--accent);color:#fff;padding:0 max(5vw,18px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;gap:clamp(24px,4vw,56px)}
-.hero .txt{padding:clamp(48px,8vw,110px) 0}
-.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
-.role{font:600 clamp(19px,2.2vw,24px)/1.3 Sora,sans-serif;margin:18px 0 22px;color:#ffe3d4}
-.hero p.lead{max-width:34em;font-size:18px;margin:0 0 30px;color:#fff6f1}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
-.btn.solid{background:#1b1714;color:#fff}
-.btn.ghost{border:2px solid #fff;color:#fff}
-.photo{align-self:end;display:flex;justify-content:center}
-.photo img{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 0 0;display:block;box-shadow:0 -20px 60px rgba(0,0,0,.18)}
-
-/* numeri */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.stat b{display:block;font:700 clamp(34px,4.5vw,52px)/1 Sora,sans-serif;color:var(--accent-ink);white-space:nowrap}
-.stat span{color:var(--mute);font-size:15px}
-
-/* chi sono */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
-.about p{margin:0 0 16px;max-width:62ch}
-
-/* esperienza */
-.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.job:last-child{border-bottom:1px solid var(--line)}
-.when{color:var(--mute);font-size:15px;white-space:nowrap}
-.when b{display:block;color:var(--ink);font:600 17px Sora,sans-serif;white-space:normal}
-.job p{margin:8px 0 0;max-width:66ch}
-.job ul{margin:10px 0 0;padding-left:20px}
-.job li{margin:4px 0}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
-.tags li{font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;background:var(--sand);border:1px solid var(--line)}
-.sand .tags li{background:var(--bg)}
-
-/* progetto */
-.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
-.proj p{margin:0 0 16px;max-width:60ch}
-.feat{display:grid;gap:14px;margin:0;padding:0;list-style:none}
-.feat li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.feat strong{display:block;font-family:Sora,sans-serif;margin-bottom:4px}
-
-/* competenze */
-.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
-.skills h3{margin-bottom:10px}
-
-/* contatti */
-.contact{background:#1b1714;color:#f4ece6}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.contact h2{margin-bottom:12px}
-.contact p{color:#cbbfb6;margin:0;max-width:44ch}
-.links{display:grid;gap:12px}
-.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:0 22px;border-radius:14px;background:#2a231f;color:#fff;text-decoration:none;font-weight:600}
-.links a:hover{background:var(--accent)}
-.links small{font-weight:400;color:#cbbfb6;overflow-wrap:anywhere;text-align:right}
-.links a:hover small{color:#fff}
-footer{background:#1b1714;color:#8f8178;font-size:14px;padding:22px max(5vw,18px);border-top:1px solid #2f2622}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-@media(max-width:860px){
-  .hero .wrap,.about,.proj,.contact .wrap{grid-template-columns:minmax(0,1fr)}
-  .hero .txt{padding-bottom:12px}
-  .photo img{max-width:340px}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .job{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:560px){
-  nav ul{display:none}
-  .skills{grid-template-columns:minmax(0,1fr)}
-}
-@media(prefers-reduced-motion:no-preference){
-  .photo img{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-  @keyframes rise{from{transform:translateY(40px);opacity:0}}
-}
+body{margin:0}
+a{color:#2443d6}a:hover{color:#16289a}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;text-wrap:balance}
+p{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:24px}
+.col{flex:1 1 300px;min-width:0}
+@media(max-width:700px){.hide-sm{display:none !important}}
 </style>
+<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0e1116; background: #ffffff; font-size: 17px; line-height: 1.6">
 
-<nav aria-label="Principale"><div class="wrap">
-  <a class="brand" href="#top"><img src="assets/logo/a-monogramma.svg" alt="">bennaloz</a>
-  <ul>
-    <li><a href="#chi-sono">Chi sono</a></li>
-    <li><a href="#esperienza">Esperienza</a></li>
-    <li><a href="#risurge">Risurge</a></li>
-    <li><a href="#competenze">Competenze</a></li>
-    <li><a href="#contatti">Contatti</a></li>
-  </ul>
-</div></nav>
+<!-- NAV -->
+<header style="border-bottom: 1px solid #e4e6eb; padding: 0 5vw">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 28px; min-height: 72px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0e1116; margin-right: auto">
+<svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#2443d6"></rect><rect x="16" y="11" width="8.5" height="42" rx="4.25" fill="#fff"></rect><circle cx="34.5" cy="39" r="10.5" fill="none" stroke="#fff" stroke-width="8.5"></circle></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 21px">bennaloz</span>
+</a>
+<nav class="hide-sm" style="display: flex; gap: 26px; font-size: 15px; font-weight: 500">
+<a href="#servizi" style="color: #0e1116; text-decoration: none">Servizi</a>
+<a href="#metodo" style="color: #0e1116; text-decoration: none">Come lavoro</a>
+<a href="#casi" style="color: #0e1116; text-decoration: none">Risultati</a>
+<a href="#chi" style="color: #0e1116; text-decoration: none">Chi sono</a>
+</nav>
+<a href="#contatti" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 10px; background: #0e1116; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px">Parliamone</a>
+</div>
+</header>
 
-<header class="hero" id="top"><div class="wrap">
-  <div class="txt">
-    <h1>Riccardo Beninatto</h1>
-    <p class="role">Senior Software Developer · .NET, Azure e agenti AI</p>
-    <p class="lead">Scrivo software da 14 anni. Ho portato il sistema di installazione e aggiornamento di TEXA su oltre 75.000 dispositivi nel mondo, guidato un team in R&amp;D e oggi lavoro su microservizi in Eurogroup. La sera costruisco Risurge, un SaaS per atleti che si usa anche parlando con un agente AI.</p>
-    <div class="cta">
-      <a class="btn solid" href="#contatti">Contattami</a>
-      <a class="btn ghost" href="cv.pdf">Scarica il CV</a>
-    </div>
-  </div>
-  <div class="photo"><img src="assets/riccardo.jpg" alt="Ritratto di Riccardo Beninatto" width="800" height="1000"></div>
-</div></header>
+<!-- HERO -->
+<section id="top" style="padding: 88px 5vw 96px">
+<div class="row" style="max-width: 1200px; margin: 0 auto; gap: 64px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="font-weight: 600; color: #2443d6; margin-bottom: 18px">Riccardo Beninatto · sviluppatore software a Treviso</p>
+<h1 style="font-size: 60px; line-height: 1.04; letter-spacing: -0.02em">Software e intelligenza artificiale che tolgono lavoro, non che ne aggiungono.</h1>
+<p style="font-size: 20px; color: #4a5060; margin-top: 24px; max-width: 34em">Aiuto imprenditori e team tecnici a eliminare le attività ripetitive, collegare i sistemi che non si parlano e rendere affidabile il software che usano ogni giorno.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 36px">
+<a href="#contatti" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 12px; background: #2443d6; color: #fff; text-decoration: none; font-weight: 600">Raccontami il tuo problema</a>
+<a href="#servizi" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 12px; border: 1.5px solid #c9cdd6; color: #0e1116; text-decoration: none; font-weight: 600">Cosa posso fare per te</a>
+</div>
+</div>
 
-<section class="band" aria-label="In numeri"><div class="wrap stats">
-  <div class="stat"><b>14 anni</b><span>di sviluppo software</span></div>
-  <div class="stat"><b>75.000+</b><span>dispositivi aggiornati dal sistema che ho progettato</span></div>
-  <div class="stat"><b>3</b><span>sviluppatori nel team R&amp;D che ho creato e guidato</span></div>
-  <div class="stat"><b>~860</b><span>test automatici su Risurge</span></div>
-</div></section>
+<!-- hero picture: un agente AI al lavoro -->
+<div style="flex: 1 1 420px; min-width: 0; background: #0e1116; color: #e9ecf3; border-radius: 22px; padding: 28px; box-shadow: 0 30px 80px rgba(14,17,22,.22); font-size: 15px">
+<div style="display: flex; align-items: center; gap: 8px; color: #8b93a7; font-size: 13px; margin-bottom: 22px">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #3ddc97"></span>
+<span>Assistente AI collegato al gestionale</span>
+</div>
+<div style="background: #1d2230; border-radius: 14px 14px 14px 4px; padding: 14px 16px; max-width: 88%">Rifai l'ordine di Rossi Srl come quello di ottobre, ma con 20 pezzi in più dell'articolo A-114.</div>
+<div style="display: flex; flex-direction: column; gap: 10px; margin: 20px 0 20px 14px; padding-left: 16px; border-left: 2px solid #2b3245; font-size: 14px; color: #b7bfd2">
+<div style="display: flex; gap: 10px"><span style="color: #3ddc97">✓</span><span>Letto l'ordine 2026/0981 del 14 ottobre</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #3ddc97">✓</span><span>Verificata la giacenza di A-114: 240 disponibili</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #3ddc97">✓</span><span>Preparata la bozza con listino cliente aggiornato</span></div>
+</div>
+<div style="background: #2443d6; color: #fff; border-radius: 14px 14px 4px 14px; padding: 14px 16px; margin-left: auto; max-width: 88%">Bozza pronta: 12 righe, totale 4.860 €. La confermo e la mando in approvazione?</div>
+<div style="display: flex; gap: 10px; margin-top: 18px; justify-content: flex-end">
+<span style="padding: 8px 14px; border-radius: 9px; border: 1px solid #39415a; font-size: 14px">Modifica</span>
+<span style="padding: 8px 14px; border-radius: 9px; background: #e9ecf3; color: #0e1116; font-weight: 600; font-size: 14px">Conferma</span>
+</div>
+<p style="color: #6c7489; font-size: 12px; margin-top: 18px">Esempio illustrativo</p>
+</div>
+</div>
+</section>
 
-<section class="band sand" id="chi-sono"><div class="wrap about">
-  <h2>Chi sono</h2>
-  <div>
-    <p>Sono uno sviluppatore backend e full-stack di Treviso. Ho passato quasi 14 anni in TEXA, dalla diagnostica veicolare su Windows CE ai servizi cloud su Azure, passando per applicazioni desktop WPF, portali ASP.NET con Angular e motori di ricerca su Solr ed ElasticSearch.</p>
-    <p>Mi piace prendere in mano un sistema e renderlo affidabile: pipeline di build e deploy, test automatici, osservabilità, architettura pulita. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori, occupandomi di pianificazione, code review e consegne.</p>
-    <p>Fuori dal lavoro mi alleno in palestra (sono istruttore di bodybuilding e fitness di 1° livello), curo l'orto e il giardino, e unisco le due passioni in Risurge.</p>
-  </div>
-</div></section>
+<!-- PER CHI -->
+<section style="background: #f2f3f6; padding: 88px 5vw">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 style="font-size: 40px; line-height: 1.1; max-width: 18em">Due tipi di persone mi chiamano</h2>
+<div class="row" style="margin-top: 40px">
+<div class="col" style="background: #fff; border-radius: 18px; padding: 36px">
+<h3 style="font-size: 24px">Chi guida un'azienda</h3>
+<p style="color: #4a5060; margin-top: 10px">Non ti interessa la tecnologia, ti interessa che il lavoro scorra.</p>
+<ul style="margin: 20px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px">
+<li>Fogli Excel copiati a mano da un programma all'altro</li>
+<li>Ore spese a cercare informazioni in mail, documenti e gestionali</li>
+<li>Un software su misura che nessuno sa più mettere a posto</li>
+<li>Curiosità sull'AI, ma nessuna idea da dove partire</li>
+</ul>
+</div>
+<div class="col" style="background: #fff; border-radius: 18px; padding: 36px">
+<h3 style="font-size: 24px">Chi guida un team tecnico</h3>
+<p style="color: #4a5060; margin-top: 10px">Ti serve un senior in più, subito operativo, per un periodo o un progetto.</p>
+<ul style="margin: 20px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px">
+<li>Rilasci manuali e fragili, senza pipeline né test</li>
+<li>Microservizi che si rompono e nessuno vede perché</li>
+<li>Un sistema .NET da modernizzare o portare su Azure</li>
+<li>Il team vuole usare i coding agent AI, ma bene</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<section class="band" id="esperienza"><div class="wrap">
-  <h2>Esperienza</h2>
+<!-- SERVIZI -->
+<section id="servizi" style="padding: 96px 5vw">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 style="font-size: 40px; line-height: 1.1">Cosa posso fare per te</h2>
+<div class="row" style="margin-top: 40px; gap: 0; border-top: 1px solid #e4e6eb">
+<div style="flex: 1 1 260px; min-width: 0; padding: 32px 28px 32px 0">
+<h3 style="font-size: 22px">AI e automazione</h3>
+<p style="color: #4a5060; margin-top: 12px">Assistenti AI che lavorano sui tuoi dati e dentro i tuoi programmi: preparano documenti, rispondono a domande interne, fanno le operazioni ripetitive. Con limiti di spesa e conferme dove servono.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; padding: 32px 28px 32px 0">
+<h3 style="font-size: 22px">Software su misura</h3>
+<p style="color: #4a5060; margin-top: 12px">Web app, portali, gestionali e API. E soprattutto integrazioni: far parlare tra loro gestionale, magazzino, e-commerce e partner esterni, anche via EDI.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; padding: 32px 28px 32px 0">
+<h3 style="font-size: 22px">Consulenza tecnica</h3>
+<p style="color: #4a5060; margin-top: 12px">Architettura, pipeline di build e rilascio, cloud Azure, monitoraggio. Prendo un sistema che funziona a fatica e lo rendo prevedibile.</p>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; padding: 32px 0">
+<h3 style="font-size: 22px">Formazione e affiancamento</h3>
+<p style="color: #4a5060; margin-top: 12px">Insegno al tuo team a lavorare con i coding agent AI, faccio code review e affianco gli sviluppatori più giovani finché non camminano da soli.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <article class="job">
-    <div class="when"><b>Eurogroup S.p.A.</b>Dic 2025 – oggi · Silea (TV)</div>
-    <div>
-      <h3>Senior Software Developer</h3>
-      <ul>
-        <li>Manutenzione ed evoluzione di un sistema a microservizi con RabbitMQ (MQTT), MongoDB e SQL Server</li>
-        <li>Pipeline Azure DevOps create da zero per build, test e deploy</li>
-        <li>Stack di osservabilità con Grafana, Loki e Prometheus su Docker</li>
-        <li>Introduzione dei coding agent AI, oggi usati nel gruppo per digitalizzare i processi interni</li>
-      </ul>
-      <ul class="tags"><li>.NET 8</li><li>RabbitMQ</li><li>MongoDB</li><li>SQL Server</li><li>Docker</li><li>Azure DevOps</li><li>Grafana</li></ul>
-    </div>
-  </article>
+<!-- METODO -->
+<section id="metodo" style="background: #0e1116; color: #e9ecf3; padding: 96px 5vw">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 style="font-size: 40px; line-height: 1.1; color: #fff">Come lavoro</h2>
+<p style="color: #a3abbe; margin-top: 14px; max-width: 40em">Piccoli passi verificabili. Vedi qualcosa che funziona presto, e decidi tu se proseguire.</p>
+<div class="row" style="margin-top: 44px; gap: 20px">
+<div class="col" style="flex-basis: 220px; border-top: 3px solid #5b74ff; padding-top: 22px">
+<h3 style="font-size: 20px; color: #fff">Ci sentiamo</h3>
+<p style="color: #a3abbe; margin-top: 8px; font-size: 16px">Mezz'ora di chiamata: mi racconti il problema, io ti dico onestamente se posso aiutarti.</p>
+</div>
+<div class="col" style="flex-basis: 220px; border-top: 3px solid #5b74ff; padding-top: 22px">
+<h3 style="font-size: 20px; color: #fff">Proposta scritta</h3>
+<p style="color: #a3abbe; margin-top: 8px; font-size: 16px">Cosa faccio, cosa no, tempi e costi. Niente sorprese a metà strada.</p>
+</div>
+<div class="col" style="flex-basis: 220px; border-top: 3px solid #5b74ff; padding-top: 22px">
+<h3 style="font-size: 20px; color: #fff">Primo risultato</h3>
+<p style="color: #a3abbe; margin-top: 8px; font-size: 16px">Un prototipo funzionante sui tuoi dati reali, da provare e correggere insieme.</p>
+</div>
+<div class="col" style="flex-basis: 220px; border-top: 3px solid #5b74ff; padding-top: 22px">
+<h3 style="font-size: 20px; color: #fff">Rilascio e supporto</h3>
+<p style="color: #a3abbe; margin-top: 8px; font-size: 16px">Messa in produzione con test e monitoraggio, e ti lascio tutto documentato.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <article class="job">
-    <div class="when"><b>Stesi S.r.l.</b>Lug 2025 – Dic 2025 · San Fior (TV)</div>
-    <div>
-      <h3>Senior Software Developer</h3>
-      <p>Interfacciamento EDI tra il database aziendale e i partner esterni tramite server AS2, in ambito WMS, con attenzione ad affidabilità e tracciabilità dei flussi.</p>
-      <ul class="tags"><li>C# .NET</li><li>SQL Server</li><li>EDI / AS2</li></ul>
-    </div>
-  </article>
+<!-- RISULTATI -->
+<section id="casi" style="padding: 96px 5vw">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 style="font-size: 40px; line-height: 1.1">Cose che ho già fatto</h2>
+<p style="color: #4a5060; margin-top: 14px; max-width: 40em">Progetti reali, da dipendente e da indipendente, in 14 anni di lavoro.</p>
+<div class="row" style="margin-top: 40px">
+<div class="col" style="flex-basis: 480px; border: 1px solid #e4e6eb; border-radius: 18px; padding: 32px">
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 52px; font-weight: 700; line-height: 1; color: #2443d6">75.000+</p>
+<h3 style="font-size: 21px; margin-top: 14px">Dispositivi aggiornati in tutto il mondo</h3>
+<p style="color: #4a5060; margin-top: 8px">In TEXA ho progettato e portato in produzione il sistema che installa e aggiorna il software della divisione Garage Equipment, dall'Europa al Giappone all'Australia.</p>
+</div>
+<div class="col" style="flex-basis: 480px; border: 1px solid #e4e6eb; border-radius: 18px; padding: 32px">
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 52px; font-weight: 700; line-height: 1; color: #2443d6">~40</p>
+<h3 style="font-size: 21px; margin-top: 14px">Azioni che un assistente AI compie al posto dell'utente</h3>
+<p style="color: #4a5060; margin-top: 8px">Risurge, il mio SaaS per atleti, si usa interamente anche parlando con un coach AI, che crea e modifica i dati con conferme e limiti di spesa.</p>
+</div>
+<div class="col" style="flex-basis: 480px; border: 1px solid #e4e6eb; border-radius: 18px; padding: 32px">
+<h3 style="font-size: 21px">Rilasci e monitoraggio costruiti da zero</h3>
+<p style="color: #4a5060; margin-top: 8px">In Eurogroup ho creato le pipeline di build, test e deploy e lo stack di monitoraggio (Grafana, Loki, Prometheus) di un sistema a microservizi, e ho introdotto i coding agent AI nel gruppo.</p>
+</div>
+<div class="col" style="flex-basis: 480px; border: 1px solid #e4e6eb; border-radius: 18px; padding: 32px">
+<h3 style="font-size: 21px">Un team costruito e guidato</h3>
+<p style="color: #4a5060; margin-top: 8px">Dal 2022 ho formato e coordinato un gruppo di tre sviluppatori in R&amp;D: pianificazione, code review e consegne.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <article class="job">
-    <div class="when"><b>TEXA S.p.A.</b>Nov 2011 – Lug 2025 · Monastier (TV)</div>
-    <div>
-      <h3>Senior Software Developer &amp; Team Lead</h3>
-      <ul>
-        <li>Progettato e portato in produzione il nuovo sistema di setup e aggiornamento al posto di InstallShield: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia</li>
-        <li>Ricerca full-text su Apache Solr (~70.000 documenti) ed ElasticSearch (milioni di record)</li>
-        <li>Servizi cloud Azure e Web API REST, portale ASP.NET MVC con Angular, applicazioni WPF e Windows CE</li>
-        <li>Pipeline Azure DevOps e unit test sui progetti critici; team lead di 3 sviluppatori da aprile 2022</li>
-      </ul>
-      <ul class="tags"><li>C# .NET</li><li>Azure</li><li>ASP.NET</li><li>Angular</li><li>ElasticSearch</li><li>Solr</li><li>WPF</li></ul>
-    </div>
-  </article>
-</div></section>
+<!-- CHI SONO -->
+<section id="chi" style="background: #f2f3f6; padding: 96px 5vw">
+<div class="row" style="max-width: 1200px; margin: 0 auto; gap: 56px; align-items: flex-start">
+<div style="flex: 0 1 280px; min-width: 0">
+<div style="aspect-ratio: 4 / 5; border-radius: 18px; background: #dfe2e9; display: flex; align-items: center; justify-content: center; color: #4a5060; font-size: 14px; text-align: center; padding: 20px">Foto in arrivo</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="font-size: 40px; line-height: 1.1">Piacere, Riccardo</h2>
+<p style="margin-top: 20px; max-width: 40em">Scrivo software da 14 anni, quasi tutti in TEXA, azienda trevigiana di diagnostica per veicoli. Ho lavorato su tutto: programmi desktop, dispositivi, portali web, servizi cloud, motori di ricerca. Oggi sono sviluppatore senior in Eurogroup e la sera costruisco Risurge.</p>
+<p style="margin-top: 16px; max-width: 40em">Mi piace capire come lavora davvero un'azienda prima di scrivere una riga di codice. E mi piace spiegare le cose senza sigle.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px">
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">.NET</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">Azure</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">Angular</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">SQL Server</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">MongoDB</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">Docker</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">API Anthropic</span>
+<span style="padding: 6px 13px; border-radius: 99px; background: #fff; font-size: 14px; font-weight: 500">Claude Code</span>
+</div>
+</div>
+</div>
+</section>
 
-<section class="band sand" id="risurge"><div class="wrap proj">
-  <div>
-    <h2>Risurge</h2>
-    <p>Il mio progetto personale: una web app per gestire l'allenamento in palestra. Schede, esecuzione della seduta, storico, analisi e check-in periodici.</p>
-    <p>La particolarità è che <strong>tutta l'applicazione si può usare parlando con un coach AI</strong>: interfaccia grafica e conversazione sono due strade equivalenti sulle stesse funzionalità. L'ho progettata, sviluppata e rilasciata da solo, dall'architettura al deploy. Oggi è in early access.</p>
-    <ul class="tags"><li>.NET 10</li><li>Angular 22</li><li>Azure</li><li>Anthropic API</li><li>Stripe</li><li>GitHub Actions</li></ul>
-  </div>
-  <ul class="feat">
-    <li><strong>Agente con circa 40 tool</strong>Il modello crea e modifica schede, programmi periodizzati, massimali e diario, sempre entro i dati del singolo atleta e con conferma prima delle modifiche importanti.</li>
-    <li><strong>Costi AI sotto controllo</strong>Tetti di spesa per abbonamento, metering, scelta del modello e un unico punto che rifiuta le chiamate senza un pagatore dichiarato.</li>
-    <li><strong>Fatto per durare</strong>Architettura a layer, circa 860 test in CI, deploy su Azure con OIDC, PWA in 6 lingue, consensi GDPR versionati.</li>
-  </ul>
-</div></section>
+<!-- CONTATTI -->
+<section id="contatti" style="background: #2443d6; color: #fff; padding: 96px 5vw">
+<div class="row" style="max-width: 1200px; margin: 0 auto; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<h2 style="font-size: 48px; line-height: 1.05; color: #fff">C'è un lavoro che ti fa perdere tempo ogni settimana?</h2>
+<p style="margin-top: 18px; font-size: 19px; color: #dfe5ff; max-width: 32em">Scrivimi due righe su cosa fate e dove si inceppa. Ti rispondo io, entro due giorni lavorativi.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<a href="mailto:ciao@bennaloz.it" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; border-radius: 14px; background: #fff; color: #0e1116; text-decoration: none; font-weight: 600">Email <span style="font-weight: 400; color: #4a5060">ciao@bennaloz.it</span></a>
+<a href="https://www.linkedin.com/in/riccardo-beninatto-23444265/" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; border-radius: 14px; background: #1a33b3; color: #fff; text-decoration: none; font-weight: 600">LinkedIn <span style="font-weight: 400; color: #dfe5ff">Riccardo Beninatto</span></a>
+<a href="https://github.com/bennaloz" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding: 0 24px; border-radius: 14px; background: #1a33b3; color: #fff; text-decoration: none; font-weight: 600">GitHub <span style="font-weight: 400; color: #dfe5ff">bennaloz</span></a>
+</div>
+</div>
+</section>
 
-<section class="band" id="competenze"><div class="wrap">
-  <h2>Competenze</h2>
-  <div class="skills">
-    <div><h3>Backend</h3><ul class="tags"><li>C# / .NET 10</li><li>ASP.NET Core</li><li>Web API REST</li><li>WCF</li></ul></div>
-    <div><h3>Architettura</h3><ul class="tags"><li>Microservizi</li><li>Clean Architecture</li><li>DDD</li><li>CQRS</li><li>SOLID</li><li>Resilienza</li></ul></div>
-    <div><h3>Cloud e DevOps</h3><ul class="tags"><li>Azure</li><li>Docker</li><li>Azure DevOps</li><li>GitHub Actions</li><li>Grafana / Loki / Prometheus</li></ul></div>
-    <div><h3>Dati e ricerca</h3><ul class="tags"><li>SQL Server</li><li>Azure SQL</li><li>MongoDB</li><li>ElasticSearch</li><li>Solr</li></ul></div>
-    <div><h3>Frontend e desktop</h3><ul class="tags"><li>Angular</li><li>TypeScript</li><li>WPF</li><li>Windows Forms</li></ul></div>
-    <div><h3>AI e qualità</h3><ul class="tags"><li>Agenti e tool calling</li><li>Claude Code</li><li>GitHub Copilot</li><li>MSTest / xUnit</li><li>OWASP Top 10</li></ul></div>
-  </div>
-</div></section>
+<footer style="background: #0e1116; color: #8b93a7; font-size: 14px; padding: 24px 5vw">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+<span>© 2026 Riccardo Beninatto · Treviso</span>
+<span>P.IVA [DA INSERIRE]</span>
+</div>
+</footer>
 
-<section class="band contact" id="contatti"><div class="wrap">
-  <div>
-    <h2>Parliamone</h2>
-    <p>Per un progetto, una collaborazione o anche solo un confronto tecnico, scrivimi. Rispondo volentieri.</p>
-  </div>
-  <div class="links">
-    <a href="mailto:beninatto.riccardo@gmail.com">Email <small>beninatto.riccardo@gmail.com</small></a>
-    <a href="https://www.linkedin.com/in/riccardo-beninatto-23444265/" rel="me">LinkedIn <small>Riccardo Beninatto</small></a>
-    <a href="https://github.com/bennaloz" rel="me">GitHub <small>bennaloz</small></a>
-  </div>
-</div></section>
-
-<footer><div class="wrap"><span>© 2026 Riccardo Beninatto · bennaloz.it</span><span>Treviso, Italia</span></div></footer>
-
+</div>
 </body>
 </html>
