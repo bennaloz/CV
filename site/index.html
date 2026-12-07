@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riccardo Beninatto · bennaloz</title>
+<meta name="description" content="Riccardo Beninatto, Senior Software Developer .NET e Azure a Treviso. 14 anni di software, sistemi distribuiti, cloud e agenti AI.">
+<link rel="icon" href="assets/logo/a-monogramma.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  diretto, concreto, da sviluppatore: fatti e numeri, niente slogan
+   IDEA   il muro arancione della foto diventa il colore del sito: una pagina calda, non il solito blu-tech
+   PICTURE la foto a tutta altezza nell'hero, su campo terracotta che continua fino al footer
+   COLOUR terracotta #c4532a dominante, inchiostro #1b1714, bianco; sabbia #f4e4d4 per le bande
+   TYPE   Sora per titoli, Inter per il testo. LAYOUT hero a due colonne, poi bande a tutta larghezza */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#141110);--ink:light-dark(#1b1714,#f4ece6);--mute:light-dark(#5d544d,#b9ada4);
+  --accent:#c4532a;--accent-ink:light-dark(#a8441f,#ec8a62);--sand:light-dark(#f6e8da,#211a16);--line:light-dark(#e6d6c7,#3a2f29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+h3{font-size:20px}
+a{color:var(--accent-ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.sand{background:var(--sand)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,18px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px Sora,sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand img{width:34px;height:34px}
+nav ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 2px;display:inline-block}
+nav ul a:hover{color:var(--accent-ink)}
+
+/* hero */
+.hero{background:var(--accent);color:#fff;padding:0 max(5vw,18px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;gap:clamp(24px,4vw,56px)}
+.hero .txt{padding:clamp(48px,8vw,110px) 0}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
+.role{font:600 clamp(19px,2.2vw,24px)/1.3 Sora,sans-serif;margin:18px 0 22px;color:#ffe3d4}
+.hero p.lead{max-width:34em;font-size:18px;margin:0 0 30px;color:#fff6f1}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.solid{background:#1b1714;color:#fff}
+.btn.ghost{border:2px solid #fff;color:#fff}
+.photo{align-self:end;display:flex;justify-content:center}
+.photo img{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 0 0;display:block;box-shadow:0 -20px 60px rgba(0,0,0,.18)}
+
+/* numeri */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat b{display:block;font:700 clamp(34px,4.5vw,52px)/1 Sora,sans-serif;color:var(--accent-ink);white-space:nowrap}
+.stat span{color:var(--mute);font-size:15px}
+
+/* chi sono */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
+.about p{margin:0 0 16px;max-width:62ch}
+
+/* esperienza */
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.when{color:var(--mute);font-size:15px;white-space:nowrap}
+.when b{display:block;color:var(--ink);font:600 17px Sora,sans-serif;white-space:normal}
+.job p{margin:8px 0 0;max-width:66ch}
+.job ul{margin:10px 0 0;padding-left:20px}
+.job li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.tags li{font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;background:var(--sand);border:1px solid var(--line)}
+.sand .tags li{background:var(--bg)}
+
+/* progetto */
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.proj p{margin:0 0 16px;max-width:60ch}
+.feat{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.feat li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.feat strong{display:block;font-family:Sora,sans-serif;margin-bottom:4px}
+
+/* competenze */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.skills h3{margin-bottom:10px}
+
+/* contatti */
+.contact{background:#1b1714;color:#f4ece6}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:#cbbfb6;margin:0;max-width:44ch}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:0 22px;border-radius:14px;background:#2a231f;color:#fff;text-decoration:none;font-weight:600}
+.links a:hover{background:var(--accent)}
+.links small{font-weight:400;color:#cbbfb6;overflow-wrap:anywhere;text-align:right}
+.links a:hover small{color:#fff}
+footer{background:#1b1714;color:#8f8178;font-size:14px;padding:22px max(5vw,18px);border-top:1px solid #2f2622}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:860px){
+  .hero .wrap,.about,.proj,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .txt{padding-bottom:12px}
+  .photo img{max-width:340px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .job{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  nav ul{display:none}
+  .skills{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .photo img{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{transform:translateY(40px);opacity:0}}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principale"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo/a-monogramma.svg" alt="">bennaloz</a>
+  <ul>
+    <li><a href="#chi-sono">Chi sono</a></li>
+    <li><a href="#esperienza">Esperienza</a></li>
+    <li><a href="#risurge">Risurge</a></li>
+    <li><a href="#competenze">Competenze</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="txt">
+    <h1>Riccardo Beninatto</h1>
+    <p class="role">Senior Software Developer · .NET, Azure e agenti AI</p>
+    <p class="lead">Scrivo software da 14 anni. Ho portato il sistema di installazione e aggiornamento di TEXA su oltre 75.000 dispositivi nel mondo, guidato un team in R&amp;D e oggi lavoro su microservizi in Eurogroup. La sera costruisco Risurge, un SaaS per atleti che si usa anche parlando con un agente AI.</p>
+    <div class="cta">
+      <a class="btn solid" href="#contatti">Contattami</a>
+      <a class="btn ghost" href="cv.pdf">Scarica il CV</a>
+    </div>
+  </div>
+  <div class="photo"><img src="assets/riccardo.jpg" alt="Ritratto di Riccardo Beninatto" width="800" height="1000"></div>
+</div></header>
+
+<section class="band" aria-label="In numeri"><div class="wrap stats">
+  <div class="stat"><b>14 anni</b><span>di sviluppo software</span></div>
+  <div class="stat"><b>75.000+</b><span>dispositivi aggiornati dal sistema che ho progettato</span></div>
+  <div class="stat"><b>3</b><span>sviluppatori nel team R&amp;D che ho creato e guidato</span></div>
+  <div class="stat"><b>~860</b><span>test automatici su Risurge</span></div>
+</div></section>
+
+<section class="band sand" id="chi-sono"><div class="wrap about">
+  <h2>Chi sono</h2>
+  <div>
+    <p>Sono uno sviluppatore backend e full-stack di Treviso. Ho passato quasi 14 anni in TEXA, dalla diagnostica veicolare su Windows CE ai servizi cloud su Azure, passando per applicazioni desktop WPF, portali ASP.NET con Angular e motori di ricerca su Solr ed ElasticSearch.</p>
+    <p>Mi piace prendere in mano un sistema e renderlo affidabile: pipeline di build e deploy, test automatici, osservabilità, architettura pulita. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori, occupandomi di pianificazione, code review e consegne.</p>
+    <p>Fuori dal lavoro mi alleno in palestra (sono istruttore di bodybuilding e fitness di 1° livello), curo l'orto e il giardino, e unisco le due passioni in Risurge.</p>
+  </div>
+</div></section>
+
+<section class="band" id="esperienza"><div class="wrap">
+  <h2>Esperienza</h2>
+
+  <article class="job">
+    <div class="when"><b>Eurogroup S.p.A.</b>Dic 2025 – oggi · Silea (TV)</div>
+    <div>
+      <h3>Senior Software Developer</h3>
+      <ul>
+        <li>Manutenzione ed evoluzione di un sistema a microservizi con RabbitMQ (MQTT), MongoDB e SQL Server</li>
+        <li>Pipeline Azure DevOps create da zero per build, test e deploy</li>
+        <li>Stack di osservabilità con Grafana, Loki e Prometheus su Docker</li>
+        <li>Introduzione dei coding agent AI, oggi usati nel gruppo per digitalizzare i processi interni</li>
+      </ul>
+      <ul class="tags"><li>.NET 8</li><li>RabbitMQ</li><li>MongoDB</li><li>SQL Server</li><li>Docker</li><li>Azure DevOps</li><li>Grafana</li></ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="when"><b>Stesi S.r.l.</b>Lug 2025 – Dic 2025 · San Fior (TV)</div>
+    <div>
+      <h3>Senior Software Developer</h3>
+      <p>Interfacciamento EDI tra il database aziendale e i partner esterni tramite server AS2, in ambito WMS, con attenzione ad affidabilità e tracciabilità dei flussi.</p>
+      <ul class="tags"><li>C# .NET</li><li>SQL Server</li><li>EDI / AS2</li></ul>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="when"><b>TEXA S.p.A.</b>Nov 2011 – Lug 2025 · Monastier (TV)</div>
+    <div>
+      <h3>Senior Software Developer &amp; Team Lead</h3>
+      <ul>
+        <li>Progettato e portato in produzione il nuovo sistema di setup e aggiornamento al posto di InstallShield: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia</li>
+        <li>Ricerca full-text su Apache Solr (~70.000 documenti) ed ElasticSearch (milioni di record)</li>
+        <li>Servizi cloud Azure e Web API REST, portale ASP.NET MVC con Angular, applicazioni WPF e Windows CE</li>
+        <li>Pipeline Azure DevOps e unit test sui progetti critici; team lead di 3 sviluppatori da aprile 2022</li>
+      </ul>
+      <ul class="tags"><li>C# .NET</li><li>Azure</li><li>ASP.NET</li><li>Angular</li><li>ElasticSearch</li><li>Solr</li><li>WPF</li></ul>
+    </div>
+  </article>
+</div></section>
+
+<section class="band sand" id="risurge"><div class="wrap proj">
+  <div>
+    <h2>Risurge</h2>
+    <p>Il mio progetto personale: una web app per gestire l'allenamento in palestra. Schede, esecuzione della seduta, storico, analisi e check-in periodici.</p>
+    <p>La particolarità è che <strong>tutta l'applicazione si può usare parlando con un coach AI</strong>: interfaccia grafica e conversazione sono due strade equivalenti sulle stesse funzionalità. L'ho progettata, sviluppata e rilasciata da solo, dall'architettura al deploy. Oggi è in early access.</p>
+    <ul class="tags"><li>.NET 10</li><li>Angular 22</li><li>Azure</li><li>Anthropic API</li><li>Stripe</li><li>GitHub Actions</li></ul>
+  </div>
+  <ul class="feat">
+    <li><strong>Agente con circa 40 tool</strong>Il modello crea e modifica schede, programmi periodizzati, massimali e diario, sempre entro i dati del singolo atleta e con conferma prima delle modifiche importanti.</li>
+    <li><strong>Costi AI sotto controllo</strong>Tetti di spesa per abbonamento, metering, scelta del modello e un unico punto che rifiuta le chiamate senza un pagatore dichiarato.</li>
+    <li><strong>Fatto per durare</strong>Architettura a layer, circa 860 test in CI, deploy su Azure con OIDC, PWA in 6 lingue, consensi GDPR versionati.</li>
+  </ul>
+</div></section>
+
+<section class="band" id="competenze"><div class="wrap">
+  <h2>Competenze</h2>
+  <div class="skills">
+    <div><h3>Backend</h3><ul class="tags"><li>C# / .NET 10</li><li>ASP.NET Core</li><li>Web API REST</li><li>WCF</li></ul></div>
+    <div><h3>Architettura</h3><ul class="tags"><li>Microservizi</li><li>Clean Architecture</li><li>DDD</li><li>CQRS</li><li>SOLID</li><li>Resilienza</li></ul></div>
+    <div><h3>Cloud e DevOps</h3><ul class="tags"><li>Azure</li><li>Docker</li><li>Azure DevOps</li><li>GitHub Actions</li><li>Grafana / Loki / Prometheus</li></ul></div>
+    <div><h3>Dati e ricerca</h3><ul class="tags"><li>SQL Server</li><li>Azure SQL</li><li>MongoDB</li><li>ElasticSearch</li><li>Solr</li></ul></div>
+    <div><h3>Frontend e desktop</h3><ul class="tags"><li>Angular</li><li>TypeScript</li><li>WPF</li><li>Windows Forms</li></ul></div>
+    <div><h3>AI e qualità</h3><ul class="tags"><li>Agenti e tool calling</li><li>Claude Code</li><li>GitHub Copilot</li><li>MSTest / xUnit</li><li>OWASP Top 10</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contatti"><div class="wrap">
+  <div>
+    <h2>Parliamone</h2>
+    <p>Per un progetto, una collaborazione o anche solo un confronto tecnico, scrivimi. Rispondo volentieri.</p>
+  </div>
+  <div class="links">
+    <a href="mailto:beninatto.riccardo@gmail.com">Email <small>beninatto.riccardo@gmail.com</small></a>
+    <a href="https://www.linkedin.com/in/riccardo-beninatto-23444265/" rel="me">LinkedIn <small>Riccardo Beninatto</small></a>
+    <a href="https://github.com/bennaloz" rel="me">GitHub <small>bennaloz</small></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Riccardo Beninatto · bennaloz.it</span><span>Treviso, Italia</span></div></footer>
+
+</body>
+</html>
