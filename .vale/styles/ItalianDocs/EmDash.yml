@@ -1,0 +1,6 @@
+extends: existence
+message: "Trattino lungo: in italiano usa virgola, due punti o parentesi."
+level: warning
+nonword: true
+tokens:
+  - '—'

@@ -1,0 +1,7 @@
+extends: existence
+message: "Elenco con etichette in grassetto e due punti: se e' un ragionamento scrivilo in prosa, se sono dati usa una tabella."
+level: suggestion
+nonword: true
+scope: raw
+tokens:
+  - '(?m)^\s*(?:[-*+]|\d+\.) \*\*[^*\n]+\*\*\s*[:—–-]'

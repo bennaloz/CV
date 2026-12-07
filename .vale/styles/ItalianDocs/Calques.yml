@@ -1,0 +1,17 @@
+extends: existence
+message: "Calco dall'inglese o giro di parole ('%s'): c'e' una forma italiana piu' diretta."
+level: warning
+ignorecase: true
+tokens:
+  - '(?:andare|andiamo|andrai|andrà|va|vai|vanno) a (?:\w+(?:are|ere|ire))'
+  - fare leva su
+  - in termini di
+  - al fine di
+  - risulta essere
+  - risultano essere
+  - performant[ei]
+  - in grado di
+  - fa(?:re)? (?:la )?differenza
+  - prendere (?:in )?carico
+  - giocare un ruolo
+  - a livello di

@@ -1,0 +1,7 @@
+extends: existence
+message: "Contrapposizione a effetto ('%s'): usala solo se il lettore crede davvero la prima parte."
+level: suggestion
+ignorecase: true
+tokens:
+  - 'non (?:è|si tratta di) (?:solo|soltanto|semplicemente|un[ao]?)\b[^.;:]{0,60}[,;:] (?:ma|è)\b'
+  - 'non solo\b[^.]{1,80}\bma anche\b'

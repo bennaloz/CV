@@ -1,0 +1,7 @@
+extends: existence
+message: "Titolo con maiuscole all'inglese ('%s'): in italiano la maiuscola va solo all'inizio e sui nomi propri."
+level: suggestion
+scope: heading
+nonword: true
+tokens:
+  - '\s[A-Z][a-zàèéìòù]{2,}\s+(?:(?:di|del|della|dei|e|per|con|in|a)\s+)?[A-Z][a-zàèéìòù]{2,}'
