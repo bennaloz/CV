@@ -1,12 +1,12 @@
 # bennaloz
 
-> Consulenza sull'intelligenza artificiale per piccole e medie imprese e team di sviluppo, di Riccardo Beninatto, sviluppatore software senior a Treviso. Analisi dei processi, assistenti AI collegati a gestionale, documenti e posta (con modelli in cloud o con un'AI interna installata sui server dell'azienda), automazioni, formazione e affiancamento tecnico.
+> Consulenza sull'intelligenza artificiale per piccole e medie imprese e team di sviluppo, di Riccardo Beninatto, sviluppatore software senior a Treviso. Analisi dei processi, assistenti AI collegati a gestionale, documenti e posta (con modelli in cloud o con un'AI privata installata sui server dell'azienda, così i dati non escono), automazioni, formazione e affiancamento tecnico.
 
 Lavora da remoto in tutta Italia e in presenza nella zona di Treviso, Venezia e Padova. Il sito è in italiano.
 
 ## Pagine
 
-- [Home](https://bennaloz.it/): esempi di applicazioni dell'AI in azienda, servizi, regole di progetto (tetto ai costi, conferma umana, dati e GDPR, risultati misurati), metodo di lavoro, esperienza e domande frequenti
+- [Home](https://bennaloz.it/): AI privata installata in azienda, esempi di applicazioni dell'AI in azienda, servizi, regole di progetto (tetto ai costi, conferma umana, dati e GDPR, risultati misurati), metodo di lavoro, esperienza e domande frequenti
 - [Informativa privacy](https://bennaloz.it/privacy.html): trattamento dei dati di chi visita il sito o scrive
 
 ## Servizi

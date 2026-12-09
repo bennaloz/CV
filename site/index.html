@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>bennaloz · Consulenza sull'intelligenza artificiale</title>
-<meta name="description" content="Consulenza sull'intelligenza artificiale per PMI e team tecnici: analisi dei processi, assistenti AI collegati ai programmi aziendali, formazione. Riccardo Beninatto, Treviso.">
+<meta name="description" content="Consulenza sull'intelligenza artificiale per PMI e team tecnici: analisi dei processi, assistenti AI collegati ai programmi aziendali, AI privata installata sui server dell'azienda, formazione. Riccardo Beninatto, Treviso.">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://bennaloz.it/">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="bennaloz">
 <meta property="og:url" content="https://bennaloz.it/">
 <meta property="og:title" content="bennaloz · Consulenza sull'intelligenza artificiale">
-<meta property="og:description" content="L'AI al lavoro nella tua azienda, dentro i programmi che usi già: analisi dei processi, assistenti collegati a gestionale e documenti, formazione.">
+<meta property="og:description" content="L'AI al lavoro nella tua azienda, dentro i programmi che usi già: analisi dei processi, assistenti collegati a gestionale e documenti, AI privata sui tuoi server, formazione.">
 <meta property="og:image" content="https://bennaloz.it/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -82,6 +82,24 @@ header nav a:hover{color:var(--blue)}
 .use{background:#fff;border-radius:18px;padding:28px}
 .use p{color:var(--mute);margin-top:8px;font-size:16px}
 .use q{display:block;margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px;quotes:none}
+
+/* ai privata */
+.priv{background:#eef1ff}
+.priv .row{gap:56px;align-items:center}
+.pv-txt{flex:1 1 460px}
+.pv-fig{flex:1 1 400px}
+.pv-pts{display:grid;gap:22px;margin-top:32px}
+.pv-pts p{color:var(--mute);margin-top:6px}
+.pv-pts h3{font-size:19px}
+.house{border:2px dashed #8f9eea;border-radius:22px;padding:24px;background:#fff}
+.house>p{font-weight:600;font-size:14px;color:var(--blue);margin-bottom:18px}
+.g3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:center}
+.src{background:var(--soft);border-radius:12px;padding:12px 10px;font-weight:600;font-size:15px;text-align:center}
+.core{grid-column:2;grid-row:1/span 2;background:var(--blue);color:#fff;border-radius:16px;padding:22px 12px;text-align:center;font:700 19px/1.2 'Space Grotesk',sans-serif}
+.core small{display:block;font:500 13px Inter,sans-serif;color:#dfe5ff;margin-top:6px}
+.out{display:flex;align-items:center;gap:12px;margin-top:16px;color:var(--mute);font-size:15px}
+.out svg{flex:none}
+@media(max-width:480px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.core{grid-column:1/-1;grid-row:auto;order:-1}}
 
 /* servizi */
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:40px;border-top:1px solid var(--line)}
@@ -169,6 +187,7 @@ footer a{color:#c3c9d8}
     bennaloz
   </a>
   <nav id="menu" aria-label="Principale">
+    <a href="#ai-privata">AI privata</a>
     <a href="#esempi">Esempi</a>
     <a href="#servizi">Servizi</a>
     <a href="#metodo">Come lavoro</a>
@@ -185,15 +204,15 @@ footer a{color:#c3c9d8}
   <div style="flex:1 1 460px">
     <p class="eyebrow">Consulenza sull'intelligenza artificiale · Treviso</p>
     <h1>L'AI al lavoro nella tua azienda, dentro i programmi che usi già.</h1>
-    <p class="lead">Ti aiuto a capire in quali attività l'AI fa risparmiare tempo e in quali no. Poi la metto in funzione: assistenti collegati a gestionale e documenti, automazioni e formazione per chi la userà.</p>
+    <p class="lead">Ti aiuto a capire in quali attività l'AI fa risparmiare tempo e in quali no. Poi la metto in funzione, collegata a gestionale e documenti. Se serve, uso un'AI privata installata sui tuoi server, così i dati non escono dall'azienda.</p>
     <div class="row" style="gap:12px;margin-top:36px">
       <a class="btn pri" href="#contatti">Scrivimi</a>
-      <a class="btn sec" href="#esempi">Vedi cosa si può fare</a>
+      <a class="btn sec" href="#ai-privata">Scopri l'AI privata</a>
     </div>
   </div>
 
   <div class="chat" role="img" aria-label="Esempio: un assistente AI prepara un ordine leggendo i dati dal gestionale e chiede conferma prima di inviarlo">
-    <div class="status"><span class="dot"></span>Assistente AI collegato al gestionale</div>
+    <div class="status"><span class="dot"></span>AI privata collegata al gestionale</div>
     <div class="msg user">Rifai l'ordine di Rossi Srl come quello di ottobre, ma con 20 pezzi in più dell'articolo A-114.</div>
     <div class="steps">
       <div><svg width="14" height="14" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#3ddc97" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Letto l'ordine 2026/0981 del 14 ottobre</div>
@@ -203,6 +222,31 @@ footer a{color:#c3c9d8}
     <div class="msg ai">Bozza pronta: 12 righe, totale 4.860 €. La mando in approvazione?</div>
     <div class="actions"><span>Modifica</span><span>Conferma</span></div>
     <p class="note">Esempio illustrativo</p>
+  </div>
+</div></section>
+
+<section class="band priv" id="ai-privata"><div class="wrap row">
+  <div class="pv-txt">
+    <h2>AI privata: i tuoi dati non escono dall'azienda</h2>
+    <p class="lead">Un modello di intelligenza artificiale installato sui server dell'azienda o su un cloud privato. Documenti, clienti e listini restano in casa e nessun fornitore esterno li vede.</p>
+    <div class="pv-pts">
+      <div><h3>Quando conviene</h3><p>Quando lavori con dati che non devono uscire: contratti, progetti, dati dei clienti o del personale. Oppure quando i tuoi clienti o le regole interne vietano i servizi AI esterni.</p></div>
+      <div><h3>Cosa serve</h3><p>Un server con una scheda grafica adatta, in azienda o in un cloud privato. Lo dimensioniamo in base a quante persone lo useranno e per quali attività.</p></div>
+      <div><h3>Cosa aspettarsi</h3><p>Sui compiti di tutti i giorni, come cercare nei documenti, riassumere e preparare bozze, lavora bene. Sui ragionamenti più complessi i grandi modelli in cloud restano avanti: si possono usare entrambi, ognuno con i dati adatti.</p></div>
+    </div>
+  </div>
+  <div class="pv-fig" role="img" aria-label="Schema: l'AI privata lavora dentro l'azienda, collegata a gestionale, documenti, email e database, senza inviare dati a fornitori esterni">
+    <div class="house">
+      <p>La tua azienda</p>
+      <div class="g3">
+        <div class="src">Gestionale</div>
+        <div class="core">AI privata<small>sui tuoi server</small></div>
+        <div class="src">Email</div>
+        <div class="src">Documenti</div>
+        <div class="src">Database</div>
+      </div>
+    </div>
+    <div class="out"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 10.5 3.8 3.8 0 0 0 7 18z" fill="none" stroke="#8b93a7" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4l16 16" stroke="#d1344b" stroke-width="2.2" stroke-linecap="round"/></svg>Nessun dato inviato a fornitori AI esterni</div>
   </div>
 </div></section>
 
@@ -229,7 +273,7 @@ footer a{color:#c3c9d8}
     </article>
     <article>
       <h3>Assistenti e automazioni su misura</h3>
-      <p>Costruisco assistenti AI collegati al gestionale, ai documenti e alla posta, che leggono i dati e compiono operazioni con il tuo permesso. Possono usare un modello in cloud o un'AI interna installata sui tuoi server. Li metto in produzione e li seguo nel tempo.</p>
+      <p>Costruisco assistenti AI collegati al gestionale, ai documenti e alla posta, che leggono i dati e compiono operazioni con il tuo permesso. Possono usare un modello in cloud o un'AI privata installata sui tuoi server. Li metto in produzione e li seguo nel tempo.</p>
       <span class="for">Per chi ha un processo preciso da alleggerire</span>
     </article>
     <article>
@@ -251,7 +295,7 @@ footer a{color:#c3c9d8}
   <div class="rules">
     <div><h3>Costi con un tetto</h3><p>Ogni assistente ha un limite di spesa mensile e un registro di quanto consuma. Sai in anticipo quanto paghi.</p></div>
     <div><h3>Conferma prima di agire</h3><p>Le operazioni che cambiano dati importanti, come ordini, pagamenti o anagrafiche, passano da una persona.</p></div>
-    <div><h3>Dati al loro posto</h3><p>Scegliamo insieme se usare un fornitore cloud o un'AI interna, nel rispetto del GDPR, e mettiamo per iscritto dove passano i dati.</p></div>
+    <div><h3>Dati al loro posto</h3><p>Scegliamo insieme se usare un fornitore cloud o un'AI privata, nel rispetto del GDPR, e mettiamo per iscritto dove passano i dati.</p></div>
     <div><h3>Risultati misurati</h3><p>Prima di partire fissiamo cosa misurare, come ore risparmiate o errori evitati, e lo verifichiamo dopo.</p></div>
   </div>
 </div></section>
@@ -290,8 +334,8 @@ footer a{color:#c3c9d8}
 <section class="band soft" id="domande"><div class="wrap">
   <h2>Domande frequenti</h2>
   <div class="faq">
-    <details><summary>I miei dati finiscono ad addestrare l'AI?</summary><p>Con i servizi per aziende dei principali fornitori, come le API di Anthropic e OpenAI, i dati inviati non vengono usati per addestrare i modelli. Scegliamo insieme il fornitore e la regione dei server, e lo mettiamo per iscritto. Se i dati non devono uscire dall'azienda, si usa un'AI interna (vedi la domanda successiva).</p></details>
-    <details><summary>Si può usare un'AI che non manda dati all'esterno?</summary><p>Sì. Un'AI interna è un modello installato sui tuoi server o su un cloud privato: documenti e dati restano in azienda e nessun fornitore esterno li vede. Rispetto ai modelli dei grandi fornitori richiede hardware dedicato e su alcuni compiti è meno capace. Nell'analisi iniziale confrontiamo le due strade sulle tue attività, e si possono anche combinare: AI interna per i dati riservati, modello in cloud per il resto.</p></details>
+    <details><summary>I miei dati finiscono ad addestrare l'AI?</summary><p>Con i servizi per aziende dei principali fornitori, come le API di Anthropic e OpenAI, i dati inviati non vengono usati per addestrare i modelli. Scegliamo insieme il fornitore e la regione dei server, e lo mettiamo per iscritto. Se i dati non devono uscire dall'azienda, si usa un'<a href="#ai-privata">AI privata</a>.</p></details>
+    <details><summary>Un'AI privata costa di più?</summary><p>Ha costi diversi. Con un modello in cloud paghi in base all'uso, mese per mese. Con un'AI privata paghi soprattutto il server, una volta, più la manutenzione, e l'uso non costa di più se aumenta. Quale convenga dipende da quante persone la usano e quanto: nell'analisi iniziale confrontiamo le due strade sui tuoi numeri, e si possono anche combinare.</p></details>
     <details><summary>Devo cambiare i programmi che uso?</summary><p>No. L'assistente si collega a quello che hai già: gestionale, database, cartelle condivise, posta. Serve che il programma abbia un modo per leggere i dati, come un'API o l'accesso al database; lo verifichiamo nell'analisi iniziale.</p></details>
     <details><summary>Quanto costa?</summary><p>Dipende dall'attività da automatizzare: ne parliamo nella prima chiamata, in base alle tue esigenze. Poi nella proposta scritta trovi il costo dello sviluppo e il costo mensile stimato dell'AI.</p></details>
     <details><summary>E l'AI Act europeo?</summary><p>Un assistente per attività interne come ordini, documenti e report non rientra tra i sistemi ad alto rischio elencati dall'AI Act. Restano due obblighi. Il primo è la trasparenza: le persone devono sapere che stanno usando un'AI. Il secondo è l'alfabetizzazione (articolo 4): l'azienda deve prendere misure perché chi usa l'AI sappia usarla, ed è ciò che copre la formazione. Per ogni progetto verifichiamo la categoria e, nei casi dubbi, coinvolgiamo il tuo consulente legale.</p></details>
