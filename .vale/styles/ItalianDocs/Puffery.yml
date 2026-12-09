@@ -1,0 +1,18 @@
+extends: existence
+message: "Enfasi ('%s'): descrivi cosa fa, il lettore giudica da se'."
+level: warning
+ignorecase: true
+tokens:
+  - potent[ei]
+  - robust[aoie]
+  - fondamental[ei]
+  - crucial[ei]
+  - semplicemente
+  - facilmente
+  - intuitiv[aoie]
+  - innovativ[aoie]
+  - all'avanguardia
+  - a 360 gradi
+  - senza soluzione di continuit.
+  - in modo (?:semplice|rapido|efficace|efficiente|intuitivo)
+  - basta (?:un|una|cliccare|premere|aprire)

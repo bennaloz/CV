@@ -1,0 +1,16 @@
+extends: existence
+message: "Frase di cornice ('%s'): il titolo dice gia' cosa contiene la sezione, entra nel merito."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bin quest[ao] (?:sezione|guida|pagina|capitolo|documento|paragrafo)\b'
+  - '\bquest[ao] (?:sezione|guida|pagina|capitolo|documento|paragrafo) (?:spiega|descrive|illustra|mostra|presenta|raccoglie)\b'
+  - '\bdi seguito (?:vengono|verranno|sono|trovi|troverai)\b'
+  - '\bvedremo\b'
+  - '\bdal semplice al complesso\b'
+  - '\bimportante (?:notare|sottolineare|ricordare|tenere presente)\b'
+  - '\bvale la pena (?:di )?(?:notare|sottolineare|ricordare)\b'
+  - '\bin (?:conclusione|sintesi|definitiva)\b'
+  - '\briassumendo\b'
+  - '\bspero che\b'

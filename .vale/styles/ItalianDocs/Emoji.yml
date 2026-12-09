@@ -1,0 +1,7 @@
+extends: existence
+message: "Emoji in un testo tecnico: toglila."
+level: warning
+nonword: true
+scope: raw
+tokens:
+  - '[\x{1F300}-\x{1FAFF}\x{2600}-\x{27BF}\x{2B50}\x{2705}]'

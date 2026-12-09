@@ -1,0 +1,6 @@
+extends: occurrence
+message: "Frase lunga (oltre 35 parole): spezzala."
+level: suggestion
+scope: sentence
+max: 35
+token: '[^\s]+'

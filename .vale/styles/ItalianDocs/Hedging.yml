@@ -1,0 +1,14 @@
+extends: existence
+message: "Cautela generica ('%s'): di' in quali casi, oppure togli la cautela."
+level: suggestion
+ignorecase: true
+tokens:
+  - in genere
+  - generalmente
+  - di solito
+  - potrebbe essere necessario
+  - a seconda dei casi
+  - in alcuni casi
+  - in determinati casi
+  - ove necessario
+  - se necessario
