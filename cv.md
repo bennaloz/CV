@@ -3,7 +3,7 @@
 
 # Riccardo Beninatto
 
-📍 Via 11 Febbraio, 2, 31030, Breda di Piave, Treviso | 📞 340 958 5817 | ✉️ beninatto.riccardo@gmail.com  
+📍 Via Alvise dal Vesco, 7, 31030, Breda di Piave, Treviso | 📞 340 958 5817 | ✉️ beninatto.riccardo@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/riccardo-beninatto-23444265/) | 🇮🇹 Italiano | 🇬🇧 Inglese B2  
 Nato il 03/01/1992 | Sesso M | Nazionalità Italiano | Patente A, B
 
