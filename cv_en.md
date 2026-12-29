@@ -11,7 +11,7 @@
 
 In 2024 I led the development of the build, installation and update system for the Garage Equipment division's software: 75,000+ devices across Europe, the US, Brazil, Japan, China, Korea and Australia. Since April 2022 I formed and led a three-person R&D development team.
 
-Currently at Eurogroup, working on a .NET 10 microservice system with RabbitMQ, MongoDB and SQL Server. I built the Azure DevOps pipelines from scratch and introduced the observability stack with Grafana, Loki and Prometheus. I am integrating a locally hosted AI model into internal processes, from quotations to technical documentation.
+Currently at Eurogroup, working on a .NET 10 microservice system with RabbitMQ, MongoDB and SQL Server. I built the Azure DevOps pipelines from scratch and introduced the observability stack with Grafana, Loki and Prometheus. I built a multi-agent development system and am integrating a locally hosted AI model into internal processes, from quotations to technical documentation.
 
 In my own time I build Risurge, a SaaS for athletes that can also be operated by talking to an AI agent. .NET 10, Angular 22, Azure, Anthropic API, CI/CD on GitHub Actions.
 
