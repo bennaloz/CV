@@ -15,13 +15,13 @@ Nato il 03/01/1992 | Sesso M | Nazionalità Italiano | Patente A, B
 
 ## 🎯 Sintesi Professionale
 
-Sviluppo software dal 2012, fino al 2025 in TEXA. Applicazioni desktop WPF e Windows Forms, software per dispositivi diagnostici su Windows CE, portali web ASP.NET MVC con frontend Angular, Web API REST, servizi cloud su Azure, motori di ricerca full-text con Solr ed ElasticSearch. Pipeline di build, test e deploy su Azure DevOps e unit test con MSTest, xUnit e Moq.
+Sviluppo software dal 2012: ho iniziato con applicazioni desktop in Windows Forms e oggi lavoro su applicazioni web e sistemi a microservizi in Angular e .NET 10.
 
-Nel 2024 ho guidato lo sviluppo del sistema di produzione, installazione e aggiornamento del software della divisione Garage Equipment: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori in R&D.
+In TEXA ho progettato e guidato il sistema che installa e aggiorna il software di oltre 75.000 dispositivi nel mondo, e ho creato e coordinato un team di sviluppo.
 
-Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 10 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus. Ho realizzato un sistema multi-agente per lo sviluppo e sto integrando un'IA locale nei processi interni, dai preventivi alla documentazione tecnica.
+In Eurogroup sono subentrato nella manutenzione e ampliamento di un sistema a microservizi e seguo lo sviluppo dell'ecosistema IA interno, dagli agenti che sviluppano il software, all'IA locale per i processi aziendali.
 
-Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversando con un agente AI. .NET 10, Angular 22, Azure, Anthropic API, CI/CD su GitHub Actions.
+Nel tempo libero sto sviluppando Risurge, un software per atleti che si usa anche conversando con un agente IA.
 
 ---
 
@@ -31,13 +31,14 @@ Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversand
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 Dicembre 2025 – Presente
 
-- Subentrato su un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
-- Applicazione di pattern di **resilienza** (retry, circuit breaker, timeout, bulkhead) alla comunicazione tra servizi
-- Creazione da zero delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
-- Introduzione dello **stack di osservabilità** (**Grafana**, **Loki**, **Prometheus**) tramite container **Docker**
+- **IA**: sviluppo dell'ecosistema aziendale e di applicazioni AI-powered
+- Subentrato in un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
+- Applicazione di pattern di **resilienza** alla comunicazione tra servizi
+- Realizzazione delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
+- Estensione e standardizzazione dello **stack di osservabilità**: **Loki** e **Prometheus** affiancati a **Grafana**, già in uso, su cui ho esposto le dashboard
 - Applicazione di **Clean Architecture** e principi **SOLID** nell'estensione del codebase, input validation e prevenzione **OWASP Top 10**
 - Ho introdotto l'uso dei **coding agent AI**, oggi utilizzati nel gruppo per accelerare la digitalizzazione dei processi interni
-- Ho realizzato un **sistema multi-agente** su Claude Code e Azure DevOps che porta una user story dalla board al merge: analisi, sviluppo in TDD, code review e collaudo affidati ad agenti distinti, coordinati da un orchestratore deterministico (**loop engineering**), con collaudo umano dove richiesto e rilascio in produzione manuale
+- Ho realizzato un **sistema multi-agente** con Claude Code e Azure DevOps che copre l'intero flusso di sviluppo di un'attività. Analisi, sviluppo con applicazione del pattern TDD, code review e collaudo sono affidati ad agenti distinti, coordinati da un orchestratore deterministico. Il collaudo umano interviene dove richiesto e il rilascio in produzione resta manuale
 - Integrazione di un'**IA locale** in processi interni: preventivazione, interpretazione della documentazione tecnica, bozze di progetti tecnici, dichiarazioni di conformità
 
 **Tech stack:** C# .NET 10, Entity Framework Core, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit, Claude Code
@@ -74,7 +75,7 @@ Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversand
 
 ## 🚀 Progetti Personali
 
-### Risurge — Piattaforma SaaS per l'allenamento
+### Risurge — Piattaforma per l'allenamento
 **Progetto personale full-stack** — in sviluppo attivo *(early access)*  
 📅 2026 – Presente
 
