@@ -19,7 +19,7 @@ Sviluppo software da 14 anni, quasi tutti in TEXA. Applicazioni desktop WPF e Wi
 
 Nel 2024 ho guidato lo sviluppo del sistema di produzione, installazione e aggiornamento del software della divisione Garage Equipment: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori in R&D.
 
-Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 10 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus. Sto integrando un'IA locale nei processi interni, dai preventivi alla documentazione tecnica.
+Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 10 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus. Ho realizzato un sistema multi-agente per lo sviluppo e sto integrando un'IA locale nei processi interni, dai preventivi alla documentazione tecnica.
 
 Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversando con un agente AI. .NET 10, Angular 22, Azure, Anthropic API, CI/CD su GitHub Actions.
 
