@@ -23,7 +23,7 @@ In my spare time I am developing Risurge, a software product for athletes that c
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 December 2025 – Present
 
-- **AI development**: development of the company ecosystem and of AI-powered applications
+- **AI**: development of the company ecosystem and of AI-powered applications
 - Took over an existing **microservice system**, responsible for its maintenance and evolution: asynchronous communication via **RabbitMQ (MQTT)**, polyglot persistence on **MongoDB** and **SQL Server** with **Entity Framework Core**
 - Applied **resilience patterns** to inter-service communication
 - Built the **Azure DevOps** build, test and deploy pipelines, with secrets managed through pipeline libraries

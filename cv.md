@@ -31,7 +31,7 @@ Nel tempo libero sto sviluppando Risurge, un software per atleti che si usa anch
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 Dicembre 2025 – Presente
 
-- **Sviluppo IA**: sviluppo dell'ecosistema aziendale e di applicazioni AI-powered
+- **IA**: sviluppo dell'ecosistema aziendale e di applicazioni AI-powered
 - Subentrato in un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
 - Applicazione di pattern di **resilienza** alla comunicazione tra servizi
 - Realizzazione delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
