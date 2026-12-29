@@ -15,13 +15,13 @@ Nato il 03/01/1992 | Sesso M | Nazionalità Italiano | Patente A, B
 
 ## 🎯 Sintesi Professionale
 
-Sviluppo software dal 2012: ho iniziato con applicazioni desktop in Windows Forms e oggi lavoro su applicazioni web e sistemi a microservizi con Angular e .NET 10.
+Sviluppo software dal 2012: ho iniziato con applicazioni desktop in Windows Forms e oggi lavoro su applicazioni web e sistemi a microservizi in Angular e .NET 10.
 
 In TEXA ho progettato e guidato il sistema che installa e aggiorna il software di oltre 75.000 dispositivi nel mondo, e ho creato e coordinato un team di sviluppo.
 
-In Eurogroup sono il riferimento per l'ecosistema IA interno e per le applicazioni basate sull'IA: dagli agenti che sviluppano il software all'IA locale per i processi aziendali.
+In Eurogroup sono subentrato nella manutenzione e ampliamento di un sistema a microservizi e seguo lo sviluppo dell'ecosistema IA interno, dagli agenti che sviluppano il software, all'IA locale per i processi aziendali.
 
-Per conto mio sviluppo Risurge, un SaaS per atleti che si usa anche conversando con un agente IA.
+Nel tempo libero sto sviluppando Risurge, un software per atleti che si usa anche conversando con un agente IA.
 
 ---
 
@@ -31,14 +31,14 @@ Per conto mio sviluppo Risurge, un SaaS per atleti che si usa anche conversando 
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 Dicembre 2025 – Presente
 
-- **Riferimento interno per l'IA**: sviluppo dell'ecosistema aziendale e di applicazioni AI-powered
-- Subentrato su un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
-- Applicazione di pattern di **resilienza** (retry, circuit breaker, timeout, bulkhead) alla comunicazione tra servizi
+- **Sviluppo IA**: sviluppo dell'ecosistema aziendale e di applicazioni AI-powered
+- Subentrato in un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
+- Applicazione di pattern di **resilienza** alla comunicazione tra servizi
 - Realizzazione delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
 - Estensione e standardizzazione dello **stack di osservabilità**: **Loki** e **Prometheus** affiancati a **Grafana**, già in uso, su cui ho esposto le dashboard
 - Applicazione di **Clean Architecture** e principi **SOLID** nell'estensione del codebase, input validation e prevenzione **OWASP Top 10**
 - Ho introdotto l'uso dei **coding agent AI**, oggi utilizzati nel gruppo per accelerare la digitalizzazione dei processi interni
-- Ho realizzato un **sistema multi-agente** su Claude Code e Azure DevOps che porta una user story dalla board al merge. Analisi, sviluppo in TDD, code review e collaudo sono affidati ad agenti distinti, coordinati da un orchestratore deterministico (**loop engineering**). Il collaudo umano interviene dove richiesto e il rilascio in produzione resta manuale
+- Ho realizzato un **sistema multi-agente** con Claude Code e Azure DevOps che copre l'intero flusso di sviluppo di un'attività. Analisi, sviluppo con applicazione del pattern TDD, code review e collaudo sono affidati ad agenti distinti, coordinati da un orchestratore deterministico. Il collaudo umano interviene dove richiesto e il rilascio in produzione resta manuale
 - Integrazione di un'**IA locale** in processi interni: preventivazione, interpretazione della documentazione tecnica, bozze di progetti tecnici, dichiarazioni di conformità
 
 **Tech stack:** C# .NET 10, Entity Framework Core, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit, Claude Code
@@ -75,7 +75,7 @@ Per conto mio sviluppo Risurge, un SaaS per atleti che si usa anche conversando 
 
 ## 🚀 Progetti Personali
 
-### Risurge — Piattaforma SaaS per l'allenamento
+### Risurge — Piattaforma per l'allenamento
 **Progetto personale full-stack** — in sviluppo attivo *(early access)*  
 📅 2026 – Presente
 

@@ -11,9 +11,9 @@ Building software since 2012: I started with Windows Forms desktop applications 
 
 At TEXA I designed and led the system that installs and updates the software of over 75,000 devices worldwide, and I formed and coordinated a development team.
 
-At Eurogroup I am the go-to person for the internal AI ecosystem and AI-powered applications: from the agents that develop software to the locally hosted AI for business processes.
+At Eurogroup I took over the maintenance and extension of a microservice system, and I look after the development of the internal AI ecosystem, from the agents that develop software to the locally hosted AI for business processes.
 
-On my own I build Risurge, a SaaS for athletes that can also be used by talking to an AI agent.
+In my spare time I am developing Risurge, a software product for athletes that can also be used by talking to an AI agent.
 
 ---
 
@@ -23,13 +23,13 @@ On my own I build Risurge, a SaaS for athletes that can also be used by talking 
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 December 2025 – Present
 
-- **Internal reference for AI**: development of the company ecosystem and of AI-powered applications
+- **AI development**: development of the company ecosystem and of AI-powered applications
 - Took over an existing **microservice system**, responsible for its maintenance and evolution: asynchronous communication via **RabbitMQ (MQTT)**, polyglot persistence on **MongoDB** and **SQL Server** with **Entity Framework Core**
-- Applied **resilience patterns** (retry, circuit breaker, timeout, bulkhead) to inter-service communication
+- Applied **resilience patterns** to inter-service communication
 - Built the **Azure DevOps** build, test and deploy pipelines, with secrets managed through pipeline libraries
 - Extended and standardised the **observability stack**: added **Loki** and **Prometheus** to the existing **Grafana**, where I published the dashboards
 - Introduced **AI coding agents**, now used across the group to accelerate the digitalisation of internal processes
-- Built a **multi-agent system** on Claude Code and Azure DevOps that takes a user story from the board to merge. Analysis, TDD development, code review and testing are handled by separate agents, coordinated by a deterministic orchestrator (**loop engineering**). Human testing steps in where required and production releases stay manual
+- Built a **multi-agent system** with Claude Code and Azure DevOps that covers the entire development flow of a task. Analysis, development following the TDD pattern, code review and testing are handled by separate agents, coordinated by a deterministic orchestrator. Human testing steps in where required and production releases stay manual
 - Integrating a **locally hosted AI model** into internal processes: quotations, interpretation of technical documentation, draft technical designs, declarations of conformity
 - Applied **Clean Architecture** and **SOLID** when extending the codebase, with input validation and **OWASP Top 10** mitigations
 
@@ -67,7 +67,7 @@ On my own I build Risurge, a SaaS for athletes that can also be used by talking 
 
 ## 🚀 Personal Projects
 
-### Risurge — SaaS platform for training
+### Risurge — Training platform
 **Personal full-stack project** — actively developed *(early access)*  
 📅 2026 – Present
 
