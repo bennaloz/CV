@@ -15,7 +15,7 @@ Nato il 03/01/1992 | Sesso M | Nazionalità Italiano | Patente A, B
 
 ## 🎯 Sintesi Professionale
 
-Sviluppo software da 14 anni, quasi tutti in TEXA. Applicazioni desktop WPF e Windows Forms, software per dispositivi diagnostici su Windows CE, portali web ASP.NET MVC con frontend Angular, Web API REST, servizi cloud su Azure, motori di ricerca full-text con Solr ed ElasticSearch. Pipeline di build, test e deploy su Azure DevOps e unit test con MSTest, xUnit e Moq.
+Sviluppo software dal 2012, fino al 2025 in TEXA. Applicazioni desktop WPF e Windows Forms, software per dispositivi diagnostici su Windows CE, portali web ASP.NET MVC con frontend Angular, Web API REST, servizi cloud su Azure, motori di ricerca full-text con Solr ed ElasticSearch. Pipeline di build, test e deploy su Azure DevOps e unit test con MSTest, xUnit e Moq.
 
 Nel 2024 ho guidato lo sviluppo del sistema di produzione, installazione e aggiornamento del software della divisione Garage Equipment: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori in R&D.
 

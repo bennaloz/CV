@@ -7,7 +7,7 @@
 
 ## 🎯 Professional Summary
 
-14 years building software, most of them at TEXA. WPF and Windows Forms desktop applications, software for diagnostic devices on Windows CE, ASP.NET MVC web portals with Angular frontends, REST Web APIs, Azure cloud services, full-text search engines with Solr and ElasticSearch. Build, test and deploy pipelines on Azure DevOps, unit testing with MSTest, xUnit and Moq.
+Building software since 2012, at TEXA until 2025. WPF and Windows Forms desktop applications, software for diagnostic devices on Windows CE, ASP.NET MVC web portals with Angular frontends, REST Web APIs, Azure cloud services, full-text search engines with Solr and ElasticSearch. Build, test and deploy pipelines on Azure DevOps, unit testing with MSTest, xUnit and Moq.
 
 In 2024 I led the development of the build, installation and update system for the Garage Equipment division's software: 75,000+ devices across Europe, the US, Brazil, Japan, China, Korea and Australia. Since April 2022 I formed and led a three-person R&D development team.
 
