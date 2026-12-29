@@ -7,7 +7,7 @@
 
 ## 🎯 Professional Summary
 
-Building software since 2012: I started with Windows Forms desktop applications and now work on web applications and microservice systems with Angular and .NET 10.
+Building software since 2012: I started with Windows Forms desktop applications and now work on web applications and microservice systems with Angular and .NET 10, integrating LLMs and AI agents.
 
 At TEXA I designed and led the system that installs and updates the software of over 75,000 devices worldwide, and I formed and coordinated a development team.
 

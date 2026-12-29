@@ -15,7 +15,7 @@ Nato il 03/01/1992 | Sesso M | Nazionalità Italiano | Patente A, B
 
 ## 🎯 Sintesi Professionale
 
-Sviluppo software dal 2012: ho iniziato con applicazioni desktop in Windows Forms e oggi lavoro su applicazioni web e sistemi a microservizi in Angular e .NET 10.
+Sviluppo software dal 2012: ho iniziato con applicazioni desktop in Windows Forms e oggi lavoro su applicazioni web e sistemi a microservizi in Angular e .NET 10, con integrazione di LLM e agenti IA.
 
 In TEXA ho progettato e guidato il sistema che installa e aggiorna il software di oltre 75.000 dispositivi nel mondo, e ho creato e coordinato un team di sviluppo.
 
