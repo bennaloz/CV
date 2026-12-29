@@ -19,7 +19,7 @@ Sviluppo software da 14 anni, quasi tutti in TEXA. Applicazioni desktop WPF e Wi
 
 Nel 2024 ho guidato lo sviluppo del sistema di produzione, installazione e aggiornamento del software della divisione Garage Equipment: oltre 75.000 dispositivi tra Europa, Stati Uniti, Brasile, Giappone, Cina, Corea e Australia. Da aprile 2022 ho creato e coordinato un team di tre sviluppatori in R&D.
 
-Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 8 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus.
+Oggi in Eurogroup lavoro su un sistema a microservizi in .NET 10 con RabbitMQ, MongoDB e SQL Server. Ho creato da zero le pipeline Azure DevOps e introdotto lo stack di osservabilità con Grafana, Loki e Prometheus. Sto integrando un'IA locale nei processi interni, dai preventivi alla documentazione tecnica.
 
 Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversando con un agente AI. .NET 10, Angular 22, Azure, Anthropic API, CI/CD su GitHub Actions.
 
@@ -31,14 +31,16 @@ Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversand
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 Dicembre 2025 – Presente
 
-- Subentrato su un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server**
+- Subentrato su un **sistema a microservizi** esistente, di cui curo manutenzione ed evoluzione: comunicazione asincrona via **RabbitMQ (MQTT)**, persistenza poliglotta su **MongoDB** e **SQL Server** con **Entity Framework Core**
 - Applicazione di pattern di **resilienza** (retry, circuit breaker, timeout, bulkhead) alla comunicazione tra servizi
 - Creazione da zero delle **pipeline Azure DevOps** per build, test e deploy, con segreti gestiti tramite pipeline library
 - Introduzione dello **stack di osservabilità** (**Grafana**, **Loki**, **Prometheus**) tramite container **Docker**
 - Applicazione di **Clean Architecture** e principi **SOLID** nell'estensione del codebase, input validation e prevenzione **OWASP Top 10**
 - Ho introdotto l'uso dei **coding agent AI**, oggi utilizzati nel gruppo per accelerare la digitalizzazione dei processi interni
+- Ho realizzato un **sistema multi-agente** su Claude Code e Azure DevOps che porta una card dalla board al merge: analisi, sviluppo in TDD, code review e collaudo affidati ad agenti distinti, coordinati da un orchestratore deterministico (**loop engineering**), con collaudo umano dove richiesto e rilascio in produzione manuale
+- Integrazione di un'**IA locale** in processi interni: preventivazione, interpretazione della documentazione tecnica, bozze di progetti tecnici, dichiarazioni di conformità
 
-**Tech stack:** C# .NET 8, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit
+**Tech stack:** C# .NET 10, Entity Framework Core, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit, Claude Code
 
 ---
 
@@ -99,7 +101,7 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 ### Linguaggi & Framework
 | Area | Tecnologie |
 |---|---|
-| **Backend** | C# .NET 8 / .NET Core, ASP.NET Core Web API, ASP.NET MVC, WCF |
+| **Backend** | C# .NET 10 / .NET Core, ASP.NET Core Web API, Entity Framework Core, ASP.NET MVC, WCF |
 | **Frontend** | Angular, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
 | **Desktop** | WPF, Windows Forms, Windows CE |
 | **Scripting/Altri** | NSIS, XSLT, JSON |
@@ -181,7 +183,7 @@ Applicazione web per la gestione dell'allenamento in palestra, rivolta agli atle
 
 ## 🏷️ Keywords
 
-`.NET` `C#` `Azure` `Microservizi` `Clean Architecture` `DDD` `CQRS` `RabbitMQ` `Docker` `SQL Server` `MongoDB` `ElasticSearch` `Angular` `TypeScript` `CI/CD` `Azure DevOps` `GitHub Copilot` `MSTest` `xUnit` `OWASP` `Team Leadership` `Agile` `Scrum` `.NET 10` `GitHub Actions` `Stripe` `SaaS` `AI Agent` `Tool Calling` `LLM Integration`
+`.NET` `C#` `Azure` `Microservizi` `Clean Architecture` `DDD` `CQRS` `RabbitMQ` `Docker` `SQL Server` `Entity Framework Core` `MongoDB` `ElasticSearch` `Angular` `TypeScript` `CI/CD` `Azure DevOps` `GitHub Copilot` `MSTest` `xUnit` `OWASP` `Team Leadership` `Agile` `Scrum` `.NET 10` `GitHub Actions` `Stripe` `SaaS` `AI Agent` `Tool Calling` `LLM Integration` `IA locale` `Loop Engineering` `Multi-agent` `Human-in-the-loop`
 
 ---
 

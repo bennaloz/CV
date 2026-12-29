@@ -11,7 +11,7 @@
 
 In 2024 I led the development of the build, installation and update system for the Garage Equipment division's software: 75,000+ devices across Europe, the US, Brazil, Japan, China, Korea and Australia. Since April 2022 I formed and led a three-person R&D development team.
 
-Currently at Eurogroup, working on a .NET 8 microservice system with RabbitMQ, MongoDB and SQL Server. I built the Azure DevOps pipelines from scratch and introduced the observability stack with Grafana, Loki and Prometheus.
+Currently at Eurogroup, working on a .NET 10 microservice system with RabbitMQ, MongoDB and SQL Server. I built the Azure DevOps pipelines from scratch and introduced the observability stack with Grafana, Loki and Prometheus. I am integrating a locally hosted AI model into internal processes, from quotations to technical documentation.
 
 In my own time I build Risurge, a SaaS for athletes that can also be operated by talking to an AI agent. .NET 10, Angular 22, Azure, Anthropic API, CI/CD on GitHub Actions.
 
@@ -23,14 +23,16 @@ In my own time I build Risurge, a SaaS for athletes that can also be operated by
 **Eurogroup S.p.A.** — Silea (TV)  
 📅 December 2025 – Present
 
-- Took over an existing **microservice system**, responsible for its maintenance and evolution: asynchronous communication via **RabbitMQ (MQTT)**, polyglot persistence on **MongoDB** and **SQL Server**
+- Took over an existing **microservice system**, responsible for its maintenance and evolution: asynchronous communication via **RabbitMQ (MQTT)**, polyglot persistence on **MongoDB** and **SQL Server** with **Entity Framework Core**
 - Applied **resilience patterns** (retry, circuit breaker, timeout, bulkhead) to inter-service communication
 - Built the **Azure DevOps** build, test and deploy pipelines from scratch, with secrets managed through pipeline libraries
 - Introduced the **observability stack** — **Grafana**, **Loki** and **Prometheus**, run as **Docker** containers
 - Introduced **AI coding agents**, now used across the group to accelerate the digitalisation of internal processes
+- Built a **multi-agent system** on Claude Code and Azure DevOps that takes a card from the board to merge: analysis, TDD development, code review and testing are handled by separate agents, coordinated by a deterministic orchestrator (**loop engineering**), with human testing where required and manual production releases
+- Integrating a **locally hosted AI model** into internal processes: quotations, interpretation of technical documentation, draft technical designs, declarations of conformity
 - Applied **Clean Architecture** and **SOLID** when extending the codebase, with input validation and **OWASP Top 10** mitigations
 
-**Tech stack:** C# .NET 8, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit
+**Tech stack:** C# .NET 10, Entity Framework Core, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit, Claude Code
 
 ---
 
@@ -91,7 +93,7 @@ Web application for gym training management, aimed at athletes: workout plan edi
 ### Languages & Frameworks
 | Area | Technologies |
 |---|---|
-| **Backend** | C# .NET 8 / .NET Core, ASP.NET Core Web API, ASP.NET MVC, WCF |
+| **Backend** | C# .NET 10 / .NET Core, ASP.NET Core Web API, Entity Framework Core, ASP.NET MVC, WCF |
 | **Frontend** | Angular, TypeScript, JavaScript, jQuery, Bootstrap, Google Material |
 | **Desktop** | WPF, Windows Forms, Windows CE |
 | **Scripting/Other** | NSIS, XSLT, JSON |
