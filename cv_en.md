@@ -28,7 +28,7 @@ In my own time I build Risurge, a SaaS for athletes that can also be operated by
 - Built the **Azure DevOps** build, test and deploy pipelines from scratch, with secrets managed through pipeline libraries
 - Introduced the **observability stack** — **Grafana**, **Loki** and **Prometheus**, run as **Docker** containers
 - Introduced **AI coding agents**, now used across the group to accelerate the digitalisation of internal processes
-- Built a **multi-agent system** on Claude Code and Azure DevOps that takes a card from the board to merge: analysis, TDD development, code review and testing are handled by separate agents, coordinated by a deterministic orchestrator (**loop engineering**), with human testing where required and manual production releases
+- Built a **multi-agent system** on Claude Code and Azure DevOps that takes a user story from the board to merge: analysis, TDD development, code review and testing are handled by separate agents, coordinated by a deterministic orchestrator (**loop engineering**), with human testing where required and manual production releases
 - Integrating a **locally hosted AI model** into internal processes: quotations, interpretation of technical documentation, draft technical designs, declarations of conformity
 - Applied **Clean Architecture** and **SOLID** when extending the codebase, with input validation and **OWASP Top 10** mitigations
 

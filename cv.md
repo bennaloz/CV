@@ -37,7 +37,7 @@ Nel tempo libero sviluppo Risurge, SaaS per atleti utilizzabile anche conversand
 - Introduzione dello **stack di osservabilità** (**Grafana**, **Loki**, **Prometheus**) tramite container **Docker**
 - Applicazione di **Clean Architecture** e principi **SOLID** nell'estensione del codebase, input validation e prevenzione **OWASP Top 10**
 - Ho introdotto l'uso dei **coding agent AI**, oggi utilizzati nel gruppo per accelerare la digitalizzazione dei processi interni
-- Ho realizzato un **sistema multi-agente** su Claude Code e Azure DevOps che porta una card dalla board al merge: analisi, sviluppo in TDD, code review e collaudo affidati ad agenti distinti, coordinati da un orchestratore deterministico (**loop engineering**), con collaudo umano dove richiesto e rilascio in produzione manuale
+- Ho realizzato un **sistema multi-agente** su Claude Code e Azure DevOps che porta una user story dalla board al merge: analisi, sviluppo in TDD, code review e collaudo affidati ad agenti distinti, coordinati da un orchestratore deterministico (**loop engineering**), con collaudo umano dove richiesto e rilascio in produzione manuale
 - Integrazione di un'**IA locale** in processi interni: preventivazione, interpretazione della documentazione tecnica, bozze di progetti tecnici, dichiarazioni di conformità
 
 **Tech stack:** C# .NET 10, Entity Framework Core, RabbitMQ, MongoDB, SQL Server, Docker, Azure DevOps, Grafana, Loki, Prometheus, MSTest, xUnit, Claude Code
